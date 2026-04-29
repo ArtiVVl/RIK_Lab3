@@ -1,0 +1,1100 @@
+origin  git@gl.vlabs.knu.ua:frecs/ce/cs/2024-2025/Arti_vvl/lab_1.git (fetch)
+origin  git@gl.vlabs.knu.ua:frecs/ce/cs/2024-2025/Arti_vvl/lab_1.git (push)
+warning: could not open directory '.Trash/': Operation not permitted
+## main
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/README.md"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/base64/1.txt"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/base64/1.txt.b64"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/base64/task2.py"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/base64/task3_a.py"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/base64/task4.py"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/base64/task4_a.py"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/base64/text3.py"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/task3.py"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/task4.py"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_1/1.txt"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_1/1.txt.b64"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_1/1.txt.bzip2"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_1/1.txt.bzip2.base64"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_1/1.txt.gzip"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_1/1.txt.rar"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_1/1.txt.xz"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_1/1.txt.zip"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_2/2.txt"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_2/2.txt.b64"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_2/2.txt.bzip2"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_2/2.txt.bzip2.base64"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_2/2.txt.gzip"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_2/2.txt.rar"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_2/2.txt.xz"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_2/2.txt.zip"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_3/3.txt"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_3/3.txt.b64"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_3/3.txt.bzip2"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_3/3.txt.bzip2.base64"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_3/3.txt.gzip"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_3/3.txt.rar"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_3/3.txt.xz"
+AD "../../../../../../Downloads/Telegram Desktop/cs_lab1_liza/text_3/3.txt.zip"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/1/TEXT_1.txt"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/1/TEXT_1.txt.bz2"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/1/TEXT_1.txt.gz"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/1/TEXT_1.txt.rar"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/1/TEXT_1.txt.xz"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/1/TEXT_1.txt.zip"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/1/TEXT_1_base64.txt"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/1/TEXT_1_base64.txt.bz2"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/2/TEXT_2.txt"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/2/TEXT_2.txt.bz2"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/2/TEXT_2.txt.gz"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/2/TEXT_2.txt.rar"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/2/TEXT_2.txt.xz"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/2/TEXT_2.txt.zip"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/2/TEXT_2_base64.txt"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/2/TEXT_2_base64.txt.bz2"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/3/TEXT_3.txt"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/3/TEXT_3.txt.bz2"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/3/TEXT_3.txt.gz"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/3/TEXT_3.txt.rar"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/3/TEXT_3.txt.xz"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/3/TEXT_3.txt.zip"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/3/TEXT_3_base64.txt"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/3/TEXT_3_base64.txt.bz2"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/base64/1.txt"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/base64/encode.py"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/base64/file.txt"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/base64/task_3.py"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/base64/task_4_part1.py"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/base64/task_4_part2.py"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/task_2.py"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/task_4.py"
+ D "../../../../../../The_way/\320\232\320\241/lab_1/task_5.py"
+AD "../../../../../../The_way/\320\237\321\200\320\260\320\272\321\202\320\270\320\272\320\260_\320\241\320\237\320\227/.vscode/settings.json"
+AD "../../../../../../The_way/\320\237\321\200\320\260\320\272\321\202\320\270\320\272\320\260_\320\241\320\237\320\227/rps_backend"
+?? ../../../../../../.CFUserTextEncoding
+?? ../../../../../../.IdentityService/
+?? ../../../../../../.ServiceHub/
+?? ../../../../../../.android/
+?? ../../../../../../.angular-config.json
+?? ../../../../../../.anydesk/
+?? ../../../../../../.aspnet/
+?? ../../../../../../.azuredatastudio/
+?? ../../../../../../.bash_profile
+?? ../../../../../../.cabal/
+?? ../../../../../../.claude-code-router/
+?? ../../../../../../.claude.json
+?? ../../../../../../.claude/
+?? ../../../../../../.codex/
+?? ../../../../../../.config/
+?? ../../../../../../.cups/
+?? ../../../../../../.dart/
+?? ../../../../../../.dartServer/
+?? ../../../../../../.docker/
+?? ../../../../../../.dotnet/
+?? ../../../../../../.flutter
+?? ../../../../../../.flutter-devtools/
+?? ../../../../../../.ghcup/
+?? ../../../../../../.gitconfig
+?? ../../../../../../.gitflow_export
+?? ../../../../../../.gitignore_global
+?? ../../../../../../.hgignore_global
+?? ../../../../../../.idlerc/
+?? ../../../../../../.ipython/
+?? ../../../../../../.junie/
+?? ../../../../../../.lesshst
+?? ../../../../../../.local/
+?? ../../../../../../.matplotlib/
+?? ../../../../../../.mono/
+?? ../../../../../../.ms_openjdk_config
+?? ../../../../../../.npm-global/
+?? ../../../../../../.npm/
+?? ../../../../../../.npmrc
+?? ../../../../../../.nuget/
+?? ../../../../../../.oracle_jre_usage/
+?? ../../../../../../.pgadmin/
+?? ../../../../../../.pub-cache/
+?? ../../../../../../.redhat/
+?? ../../../../../../.ssh/
+?? ../../../../../../.stCommitMsg
+?? ../../../../../../.stack/
+?? ../../../../../../.swiftpm/
+?? ../../../../../../.templateengine/
+?? ../../../../../../.viminfo
+?? ../../../../../../.vscode/
+?? ../../../../../../.zprofile
+?? ../../../../../../.zsh_history
+?? ../../../../../../.zsh_sessions/
+?? ../../../../../../.zshrc
+?? ../../../../../../.zshrc-e
+?? ../../../../../../.zshrc_backup
+?? "../../../../../../Applications (Parallels)/"
+?? ../../../../../../Applications/
+?? "../../../../../../CV - Artem Kulik - 2025 - ua.docx"
+?? "../../../../../../CV - Artem Kulik.pdf"
+?? ../../../../../
+?? ../../../../../../Docker/
+?? ../../../../../../Documents/
+?? ../../../../../../Downloads/$RECYCLE.BIN/
+?? ../../../../../../Downloads/(uakino.me)_ditya-pogodi.torrent
+?? ../../../../../../Downloads/01_01_-_Data_and_Databases.pdf
+?? ../../../../../../Downloads/01_02_-_Database_Modelling.pdf
+?? ../../../../../../Downloads/01_03_-_Database_Modelling_in_More_Details.pdf
+?? ../../../../../../Downloads/01_04_-_Fundamental_Database_Requirements.pdf
+?? ../../../../../../Downloads/01_05_-_Database_Types.pdf
+?? ../../../../../../Downloads/01_06_-_Relational_Model.pdf
+?? ../../../../../../Downloads/01_EPAM_SQL_Basics_Introduction_to_Querying.pdf
+?? ../../../../../../Downloads/02_01_-_Relations.pdf
+?? ../../../../../../Downloads/02_02_-_Relations_-_Ideas_to_Consider.pdf
+?? ../../../../../../Downloads/02_03_-_Keys_-_part_1.pdf
+?? ../../../../../../Downloads/02_03_-_Keys_-_part_2.pdf
+?? ../../../../../../Downloads/02_04_-_Relationships_-_part_1.pdf
+?? ../../../../../../Downloads/02_04_-_Relationships_-_part_2.pdf
+?? ../../../../../../Downloads/02_04_-_Relationships_-_part_3.pdf
+?? ../../../../../../Downloads/02_05_-_Referential_Integrity.pdf
+?? ../../../../../../Downloads/02_06_-_Indexes.pdf
+?? ../../../../../../Downloads/02_07_-_Index_Types.pdf
+?? ../../../../../../Downloads/02_08_-_Physical_Storage_of_Database_Objects.pdf
+?? ../../../../../../Downloads/02_EPAM_SQL_Basics_Deep_Dive_Into_SQL.pdf
+?? ../../../../../../Downloads/03_01_-_Data_Operation_Anomalies.pdf
+?? ../../../../../../Downloads/03_02_-_Dependency_Theory_-_part_1.pdf
+?? ../../../../../../Downloads/03_02_-_Dependency_Theory_-_part_2.pdf
+?? ../../../../../../Downloads/03_03_-_Normalization_Requirements.pdf
+?? ../../../../../../Downloads/03_04_-_Normal_Forms_-_part_1.pdf
+?? ../../../../../../Downloads/03_04_-_Normal_Forms_-_part_2.pdf
+?? ../../../../../../Downloads/03_04_-_Normal_Forms_-_part_3.pdf
+?? ../../../../../../Downloads/03_05_-_Denormalization.pdf
+?? ../../../../../../Downloads/03_06_-_Normalization_Step-by-Step_Sample.pdf
+?? ../../../../../../Downloads/03_EPAM_SQL_Basics_Constraints_And_Functions.pdf
+?? ../../../../../../Downloads/04_01_-_Infological_Modelling_Objectives.pdf
+?? ../../../../../../Downloads/04_02_-_Infological_Modelling_Techniques_and_Tools.pdf
+?? ../../../../../../Downloads/04_03_-_Infological_Modelling_Sample.pdf
+?? ../../../../../../Downloads/04_04_-_Datalogical_Modelling_Objectives.pdf
+?? ../../../../../../Downloads/04_05_-_Datalogical_Modelling_Techniques_and_Tools.pdf
+?? ../../../../../../Downloads/04_06_-_Datalogical_Modelling_Sample.pdf
+?? ../../../../../../Downloads/04_07_-_Physical_Modelling_Objectives.pdf
+?? ../../../../../../Downloads/04_08_-_Physical_Modelling_Techniques_and_Tools.pdf
+?? ../../../../../../Downloads/04_09_-_Physical_Modelling_Sample.pdf
+?? ../../../../../../Downloads/04_10_-_Reverse_Engineering.pdf
+?? ../../../../../../Downloads/05_01_-_Views.pdf
+?? ../../../../../../Downloads/05_02_-_Checks.pdf
+?? ../../../../../../Downloads/05_03_-_Triggers.pdf
+?? ../../../../../../Downloads/05_04_-_Stored_Routines.pdf
+?? "../../../../../../Downloads/05_05_-_Transactions (1).pdf"
+?? ../../../../../../Downloads/05_05_-_Transactions.pdf
+?? ../../../../../../Downloads/06_01_-_Database_Quality_on_Modelling_Stage.pdf
+?? ../../../../../../Downloads/06_02_-_Database_Quality_in_Production.pdf
+?? ../../../../../../Downloads/06_03_-_Additional_Database_Quality_Ideas.pdf
+?? ../../../../../../Downloads/0d24819e-70e7-44f6-a3d8-4518abbf2b00.xlsx
+?? "../../../../../../Downloads/1 (1).sql"
+?? "../../../../../../Downloads/1 (2).sql"
+?? "../../../../../../Downloads/1 (3).sql"
+?? ../../../../../../Downloads/1.1.1_Database_Management_System_Part_1.pdf
+?? ../../../../../../Downloads/1.1.2_Database_Management_System_Part_2.pdf
+?? ../../../../../../Downloads/1.3._Advanced_Databases_and_SQL_Querying_P1.2022.pdf
+?? ../../../../../../Downloads/1.3._Advanced_Databases_and_SQL_Querying_P2.2022.pdf
+?? ../../../../../../Downloads/1.3._Advanced_Databases_and_SQL_Querying_P3.pdf
+?? ../../../../../../Downloads/1.sql
+?? "../../../../../../Downloads/2 (1).sql"
+?? "../../../../../../Downloads/2 (2).sql"
+?? "../../../../../../Downloads/2 (3).sql"
+?? ../../../../../../Downloads/2.1.1_Introduction_to_Business_Intelligence_and_Data_Warehouse_Part_1.pdf
+?? ../../../../../../Downloads/2.1.2_Introduction_to_Business_Intelligence_and_Data_Warehouse_Part_2.pdf
+?? ../../../../../../Downloads/2.2.1_Extract_Transform_Load.pdf
+?? ../../../../../../Downloads/2.2.2_Data_Serialization-Popular_File_Formats.pdf
+?? ../../../../../../Downloads/2.3_Implementing_ETL_with_SQL_SSIS.pdf
+?? ../../../../../../Downloads/2.sql
+?? "../../../../../../Downloads/3 \320\272\321\203\321\200\321\201-20241117T181424Z-001 (1).zip"
+?? "../../../../../../Downloads/3 \320\272\321\203\321\200\321\201-20241117T181424Z-001.zip"
+?? ../../../../../../Downloads/3_databases.docx
+?? ../../../../../../Downloads/ActivityDiagram.png
+?? "../../../../../../Downloads/AnyMP4 Mac Blu-ray Player_6.3.78.dmg"
+?? ../../../../../../Downloads/ArtemKulikSQL2/
+?? ../../../../../../Downloads/Artem_Kulik_CV_UA.pdf
+?? ../../../../../../Downloads/Artem_Kulik_CV_UA_reconstructed.docx
+?? "../../../../../../Downloads/Artem_Kulik_Data_Analyst_CV (1).pdf"
+?? ../../../../../../Downloads/Artem_Kulik_Data_Analyst_CV.pdf
+?? "../../../../../../Downloads/Beige and Black Minimalist Project Deck Presentation.pdf"
+?? ../../../../../../Downloads/CTECH_DB_05_-_Additional_Database_Objects_and_Processes_-_task.eap
+?? ../../../../../../Downloads/CTECH_DB_06_-_Database_Quality_-_task.eap
+?? "../../../../../../Downloads/ChatGPT Image Jul 29, 2025, 10_33_38 PM.png"
+?? "../../../../../../Downloads/ChatGPT Image Jul 7, 2025, 12_24_46 AM.png"
+?? "../../../../../../Downloads/ChatGPT Image Jul 7, 2025, 12_25_00 AM.png"
+?? "../../../../../../Downloads/ChatGPT Image Jul 7, 2025, 12_26_08 AM.png"
+?? "../../../../../../Downloads/ChatGPT Image Jul 7, 2025, 12_32_06 AM.png"
+?? "../../../../../../Downloads/ChatGPT Image Jul 7, 2025, 12_37_30 AM.png"
+?? "../../../../../../Downloads/Checklist + Statistics.xlsx"
+?? ../../../../../../Downloads/Claude.dmg
+?? ../../../../../../Downloads/CoinsGroup_Dialog_Tree.pdf
+?? ../../../../../../Downloads/CoinsGroup_Dialog_Tree_FIXED.pdf
+?? ../../../../../../Downloads/CoinsGroup_Dialog_Tree_FULL.pdf
+?? ../../../../../../Downloads/CoinsGroup_UA_DialogTree_FULL_READY.pdf
+?? ../../../../../../Downloads/CoinsGroup_UA_FullScript_OK.pdf
+?? ../../../../../../Downloads/Coins_Group_Full_Script_Series2_UKR.docx
+?? "../../../../../../Downloads/Coins_Group_\320\241\320\272\321\200\320\270\320\277\321\202_\320\240\320\276\320\267\320\274\320\276\320\262\320\270.docx"
+?? "../../../../../../Downloads/Coins_Group_\320\241\320\272\321\200\320\270\320\277\321\202_\320\240\320\276\320\267\320\274\320\276\320\262\320\270_\320\236\320\275\320\276\320\262\320\273\320\265\320\275\320\270\320\271.docx"
+?? "../../../../../../Downloads/Coins_Group_\320\241\320\272\321\200\320\270\320\277\321\202_\320\244\321\226\320\275\320\260\320\273\321\214\320\275\320\270\320\271.docx"
+?? "../../../../../../Downloads/Coins_Group_\320\241\320\272\321\200\320\270\320\277\321\202_\320\244\321\226\320\275\320\260\320\273\321\214\320\275\320\270\320\271_\320\237\320\276\320\262\320\275\320\270\320\271.docx"
+?? "../../../../../../Downloads/Company 2/"
+?? ../../../../../../Downloads/Company/
+?? ../../../../../../Downloads/DQE_Task_2.zip
+?? ../../../../../../Downloads/DQE_Task_2/
+?? ../../../../../../Downloads/DSCF3364.JPG
+?? "../../../../../../Downloads/DSCF3371 copy.JPG"
+?? ../../../../../../Downloads/DSCF3371.JPG
+?? ../../../../../../Downloads/DSCF3374.JPG
+?? ../../../../../../Downloads/DSCF3377.JPG
+?? ../../../../../../Downloads/DSCF3379.JPG
+?? ../../../../../../Downloads/DSCF3381.JPG
+?? ../../../../../../Downloads/DSCF3391.JPG
+?? ../../../../../../Downloads/DSCF3394.JPG
+?? ../../../../../../Downloads/DSCF3395.JPG
+?? ../../../../../../Downloads/DSCF3396.JPG
+?? ../../../../../../Downloads/DSCF3398.JPG
+?? ../../../../../../Downloads/DSCF3400.JPG
+?? ../../../../../../Downloads/DSCF3402.JPG
+?? ../../../../../../Downloads/DSCF3403.JPG
+?? ../../../../../../Downloads/DSCF3438.JPG
+?? ../../../../../../Downloads/DSCF3449.JPG
+?? ../../../../../../Downloads/DSCF3457.JPG
+?? "../../../../../../Downloads/Data Analytics data never lies (1).pdf"
+?? "../../../../../../Downloads/Data Analytics data never lies.pdf"
+?? ../../../../../../Downloads/Defect_Reporting.pdf
+?? ../../../../../../Downloads/Ethical_Activation_Call_Scripts.rtf
+?? "../../../../../../Downloads/Exercise1 (1)/"
+?? "../../../../../../Downloads/Exercise2 (1).zip"
+?? "../../../../../../Downloads/Exercise2 (1)/"
+?? ../../../../../../Downloads/Gemini_Generated_Image_nd41yjnd41yjnd41.png
+?? "../../../../../../Downloads/Gemini_Generated_Image_zff9e2zff9e2zff9 (1).png"
+?? ../../../../../../Downloads/Gemini_Generated_Image_zff9e2zff9e2zff9.png
+?? ../../../../../../Downloads/HOT_SCRIPT_25_UA.docx
+?? ../../../../../../Downloads/HW_DQE.xlsx
+?? ../../../../../../Downloads/HappyDog-Angular-master/
+?? ../../../../../../Downloads/Hmytron_Lab2.docx
+?? ../../../../../../Downloads/Hot_Audience_Activation_Script.docx
+?? ../../../../../../Downloads/Hot_Audience_Script_Easy_Open_Questions.docx
+?? ../../../../../../Downloads/IMG_5553.MOV
+?? ../../../../../../Downloads/INTRODUCTION_TO_SOFTWARE_FUNCTIONAL_TESTING.pdf
+?? "../../../../../../Downloads/Install League of Legends ru.app/"
+?? "../../../../../../Downloads/Install League of Legends ru.zip"
+?? ../../../../../../Downloads/Kulik_dogovir.pdf
+?? ../../../../../../Downloads/Kulik_dogovir1.pdf
+?? ../../../../../../Downloads/Kulik_dogovir2.pdf
+?? ../../../../../../Downloads/Kulik_dogovir3.pdf
+?? "../../../../../../Downloads/Kulik_lab1 (1).pdf"
+?? ../../../../../../Downloads/Kulik_lab1.docx
+?? ../../../../../../Downloads/Kulik_lab1.pdf
+?? "../../../../../../Downloads/Lab01 OpenMP Sections.pdf"
+?? "../../../../../../Downloads/Lab02 OpenMP (for) (1).pdf"
+?? "../../../../../../Downloads/Lab02 OpenMP (for).pdf"
+?? "../../../../../../Downloads/Lab03 MPI.pdf"
+?? "../../../../../../Downloads/Lab06 MPI (1).pdf"
+?? "../../../../../../Downloads/Lab06 MPI.pdf"
+?? ../../../../../../Downloads/Mark.docx
+?? "../../../../../../Downloads/Microsoft_AutoUpdate_4.81.25111027_Updater (1).pkg"
+?? ../../../../../../Downloads/Microsoft_AutoUpdate_4.81.25111027_Updater.pkg
+?? ../../../../../../Downloads/Microsoft_AutoUpdate_4.81.25121042_Updater.pkg
+?? "../../../../../../Downloads/Microsoft_AutoUpdate_4.82.26020434_Updater (1).pkg"
+?? ../../../../../../Downloads/Microsoft_AutoUpdate_4.82.26020434_Updater.pkg
+?? "../../../../../../Downloads/Minecraft (1).dmg"
+?? ../../../../../../Downloads/Minecraft.dmg
+?? ../../../../../../Downloads/Minecraft_Bedrock_Launcher_v0.14.0-macOS-x86_64-0.2.463_macOS_10.13.0.dmg
+?? ../../../../../../Downloads/Norway_and_Sweden.docx
+?? ../../../../../../Downloads/Norway_and_Sweden_Report_EN.pdf
+?? "../../../../../../Downloads/Pipeline \320\277\320\276\321\200\321\202\321\204\320\265\320\273\320\270 (1).xlsx"
+?? "../../../../../../Downloads/Pipeline \320\277\320\276\321\200\321\202\321\204\320\265\320\273\320\270.xlsx"
+?? ../../../../../../Downloads/Requirements_Analysis.pdf
+?? ../../../../../../Downloads/SKILL.md
+?? "../../../../../../Downloads/Screenshot 2024-01-04 at 20.43.55.png"
+?? "../../../../../../Downloads/Screenshot 2024-02-13 at 00.09.51.png"
+?? "../../../../../../Downloads/Screenshot 2024-02-13 at 00.10.01.png"
+?? "../../../../../../Downloads/Screenshot 2024-03-14 at 13.15.30.png"
+?? "../../../../../../Downloads/Screenshot 2024-08-01 at 16.57.12.png"
+?? "../../../../../../Downloads/Screenshot 2024-08-01 at 16.57.24.png"
+?? "../../../../../../Downloads/Screenshot 2024-08-01 at 16.57.41.png"
+?? "../../../../../../Downloads/Screenshot 2024-08-02 at 17.24.55.png"
+?? "../../../../../../Downloads/Screenshot 2024-08-02 at 17.25.04.png"
+?? "../../../../../../Downloads/Screenshot 2024-08-02 at 17.25.12.png"
+?? "../../../../../../Downloads/TLauncher.v17 (1).zip"
+?? "../../../../../../Downloads/TLauncher.v17 (1)/"
+?? "../../../../../../Downloads/TLauncher.v17 2/"
+?? ../../../../../../Downloads/TLauncher.v17.zip
+?? ../../../../../../Downloads/TLauncher.v17/
+?? ../../../../../../Downloads/Task_1_select.sql
+?? ../../../../../../Downloads/Task_4_select.sql
+?? "../../../../../../Downloads/Tech Interview Preparation for Artem.docx"
+?? "../../../../../../Downloads/Telegram Desktop/+ \321\210\320\276\321\202\320\276 \321\202\320\260\320\274 \321\205\320\267.sql"
+?? "../../../../../../Downloads/Telegram Desktop/-  - Wizard [School of Evocation] (3).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/0101-0630 payments (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/0101-0630 payments (3).sql"
+?? "../../../../../../Downloads/Telegram Desktop/0101-0630 payments.sql"
+?? "../../../../../../Downloads/Telegram Desktop/021225  \320\241\320\206\320\242\320\206 \320\244\320\206\320\235\320\220\320\235\320\241 \320\244\320\232   2708312,88.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/021225  \320\241\320\206\320\242\320\206 \320\244\320\206\320\235\320\220\320\235\320\241 \320\244\320\232 \320\242\320\236\320\222  435593,07.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/041225  \320\241\320\206\320\242\320\206 \320\244\320\206\320\235\320\220\320\235\320\241 \320\244\320\232   1424556,71.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/060226  \320\244\320\220\320\232\320\242\320\236\320\240 \320\237 \320\242\320\236\320\222  2280460,48.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/1.sql"
+?? "../../../../../../Downloads/Telegram Desktop/121225   \320\220\320\242 \320\206\320\224\320\225\320\257 \320\221\320\220\320\235\320\232   9238597,00.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/123-KI-2024-2025-2-sem.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/123-KI-2024-2025-2-sem__250717_051337.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/123_\320\232\320\206_2025_2026_2_\321\201\320\265\320\274_09d2df69_71fc_4274_9197_62d562621a98.docx"
+?? "../../../../../../Downloads/Telegram Desktop/17.04.2026_\320\224\320\236\320\224\320\220\320\242\320\232\320\236\320\222\320\206 2_\320\262\321\226\320\264\320\277\320\276\320\262\321\226\320\264\321\226_\320\237\320\243\320\234\320\221.docx"
+?? "../../../../../../Downloads/Telegram Desktop/17691935547790_Prays_list_OPT_vid_10kg.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/2.sql"
+?? "../../../../../../Downloads/Telegram Desktop/2023-2025 \320\264\321\226\321\227_\320\262\320\270\321\202\321\200\320\260\321\202\320\270.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/20251027 \320\260\320\264\321\200\320\265\321\201\320\260 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/20251027 \320\260\320\264\321\200\320\265\321\201\320\260 (3).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/20251027 \320\260\320\264\321\200\320\265\321\201\320\260 (4).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/20251027 \320\260\320\264\321\200\320\265\321\201\320\260.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/20251103 \320\272\320\276\320\265\321\204.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/20251230 \320\220\320\241\320\222\320\237 \320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/20251230 \321\226\320\275\321\204\320\276 \320\277\321\200\320\276 \320\274\320\260\320\271\320\275\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/20260105 \320\272\320\276\320\265\321\204.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/20260114 \321\226\320\264\320\265\321\217 \320\277\320\276\320\264\320\260\321\207\320\260.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/20260115 \320\220\320\241\320\222\320\237 \320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/20260317 \320\206\320\237\320\235 \320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/25.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/281125  \320\233\320\206\320\235\320\225\320\243\320\240\320\220 \320\243\320\232\320\240\320\220\320\207\320\235\320\220    2985965,68.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/301225  \320\234\320\206\320\233\320\236\320\220\320\235 \320\242\320\236\320\222   3475956,79.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/301225 \320\234\320\206\320\233\320\236\320\220\320\235 \320\242\320\236\320\222  291796,24.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/AIDA64_Extreme_Business_Engineer_Network_Audit_8_20_8100_Portable.torrent"
+?? "../../../../../../Downloads/Telegram Desktop/Alina Kovalchuk.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Artem_Kulik_Data_Analyst_CV.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/BD_overview_LastEdition.docx"
+?? "../../../../../../Downloads/Telegram Desktop/Book2.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/CF_\320\250\320\260\320\261\320\273\320\276\320\275 \342\200\223 \320\275\320\276\320\262\320\270\320\271.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/CF_\320\264\320\273\321\217 \321\202\320\270\320\267\320\265\321\200\320\260 \321\226\320\275\320\262\320\265\321\201\321\202\320\276\321\200\320\260 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/CF_\320\264\320\273\321\217 \321\202\320\270\320\267\320\265\321\200\320\260 \321\226\320\275\320\262\320\265\321\201\321\202\320\276\321\200\320\260.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/CV - Artem Kulik - 2024 - ua.docx"
+?? "../../../../../../Downloads/Telegram Desktop/Cars_Legal.sql"
+?? "../../../../../../Downloads/Telegram Desktop/ChatExport_2025-09-03/"
+?? "../../../../../../Downloads/Telegram Desktop/ChatExport_2025-10-26 (1)/"
+?? "../../../../../../Downloads/Telegram Desktop/ChatExport_2025-10-26/"
+?? "../../../../../../Downloads/Telegram Desktop/Checklist 2024 uk.docx"
+?? "../../../../../../Downloads/Telegram Desktop/DSP-Lab-5.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/DSP-Lab-6.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/DSP-Lab-7.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/DSP-lab-1-2.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/DSP-lab-3.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/DSP-lab-4.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Dodatkova uhoda_1 do DF 29_12_2025_M MILOAN_FP (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Dodatkova uhoda_1 do DF 29_12_2025_M MILOAN_FP.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Dodatkova uhoda_1 do DF 29_12_2025_T MILOAN_FP (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Dodatkova uhoda_1 do DF 29_12_2025_T MILOAN_FP.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Drawing1.bak"
+?? "../../../../../../Downloads/Telegram Desktop/Drawing1.dwg"
+?? "../../../../../../Downloads/Telegram Desktop/Drawing2.bak"
+?? "../../../../../../Downloads/Telegram Desktop/Drawing2.dwg"
+?? "../../../../../../Downloads/Telegram Desktop/Drawing3.bak"
+?? "../../../../../../Downloads/Telegram Desktop/Drawing3.dwg"
+?? "../../../../../../Downloads/Telegram Desktop/Drawing4.bak"
+?? "../../../../../../Downloads/Telegram Desktop/Drawing4.dwg"
+?? "../../../../../../Downloads/Telegram Desktop/F7_\320\232\320\206_123_\320\232\320\206_2025_2026_2_\321\201\320\265\320\274_7394f3b8_0a3f_4b85_a5ac_4d2b92f654be.docx"
+?? "../../../../../../Downloads/Telegram Desktop/GRAFIK-SESIYI-ispyty-1-sem-2024-2025.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Hmytron_Lab2.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/HomeWork_7 (Question).rar"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_1030.HEIC"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_1342.HEIC"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_20210101_024628.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_20210101_025804.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_20210101_025805.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_20210101_025813.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_20210101_025826.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_20210101_025828.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_20210101_025829.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_20210101_025831.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_20210101_025835.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_20220614_141929.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_3159.HEIC"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_5154.PNG"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_7288.JPG"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_7732.JPG"
+?? "../../../../../../Downloads/Telegram Desktop/IMG_7737.PNG"
+?? "../../../../../../Downloads/Telegram Desktop/IRR lot 13-14.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/IRR.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/IRR_\321\202\320\260\320\261\320\273\320\270\321\207\320\272\320\260_\321\203\321\207\320\260\321\201\320\275\320\270\320\272\321\226\320\262_\320\264\321\200\321\203\320\263\320\276\320\263\320\276_\321\202\321\203\321\200\321\203 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/IRR_\321\202\320\260\320\261\320\273\320\270\321\207\320\272\320\260_\321\203\321\207\320\260\321\201\320\275\320\270\320\272\321\226\320\262_\320\264\321\200\321\203\320\263\320\276\320\263\320\276_\321\202\321\203\321\200\321\203.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/Identity_06.04.2021.rar"
+?? "../../../../../../Downloads/Telegram Desktop/Igor Yashan.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Java (2).7z"
+?? "../../../../../../Downloads/Telegram Desktop/Java.7z"
+?? "../../../../../../Downloads/Telegram Desktop/L-1-1.png"
+?? "../../../../../../Downloads/Telegram Desktop/L-1-2.png"
+?? "../../../../../../Downloads/Telegram Desktop/L-1-3-4.png"
+?? "../../../../../../Downloads/Telegram Desktop/L-1-5.png"
+?? "../../../../../../Downloads/Telegram Desktop/L-1-6.png"
+?? "../../../../../../Downloads/Telegram Desktop/LAB3-2-1.zip"
+?? "../../../../../../Downloads/Telegram Desktop/Lab 1.docx"
+?? "../../../../../../Downloads/Telegram Desktop/Lab1.1.zip"
+?? "../../../../../../Downloads/Telegram Desktop/Lab1.doc"
+?? "../../../../../../Downloads/Telegram Desktop/Lab14.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Lab2.doc"
+?? "../../../../../../Downloads/Telegram Desktop/Lab3.doc"
+?? "../../../../../../Downloads/Telegram Desktop/Lab4.doc"
+?? "../../../../../../Downloads/Telegram Desktop/Lab5.doc"
+?? "../../../../../../Downloads/Telegram Desktop/Lab6.doc"
+?? "../../../../../../Downloads/Telegram Desktop/LabVIEW_\321\202\320\265\320\274\320\270_\320\277\321\200\320\265\320\267\320\265\320\275\321\202\320\260\321\206\321\226\320\271.docx"
+?? "../../../../../../Downloads/Telegram Desktop/Laba-001-PP-2026 (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Laba-001-PP-2026.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Laba-002-PP-2026.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Laba-003-PP-2026 (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Laba-003-PP-2026.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Labs_backup.zip"
+?? "../../../../../../Downloads/Telegram Desktop/MDBS_U3_L09_15.zip"
+?? "../../../../../../Downloads/Telegram Desktop/MY SAMPLE -Presentation 2024.docx"
+?? "../../../../../../Downloads/Telegram Desktop/Mafia_Task.txt"
+?? "../../../../../../Downloads/Telegram Desktop/Mafia_Tasks.txt"
+?? "../../../../../../Downloads/Telegram Desktop/Main.7z"
+?? "../../../../../../Downloads/Telegram Desktop/Mark.docx"
+?? "../../../../../../Downloads/Telegram Desktop/Merlian3-1-1.zip"
+?? "../../../../../../Downloads/Telegram Desktop/Merlian3-1-3.zip"
+?? "../../../../../../Downloads/Telegram Desktop/Merlian3-1-4.zip"
+?? "../../../../../../Downloads/Telegram Desktop/NEW \320\262\321\226\320\264\320\272\321\200\320\270\321\202\321\226 \320\222\320\237 \320\2626.sql"
+?? "../../../../../../Downloads/Telegram Desktop/NEW_\320\237\320\273\320\260\321\202\320\276\321\201\320\277\321\200\320\276\320\274\320\276\320\266\320\275\321\226\321\201\321\202\321\214_+_\320\274\320\260\320\271\320\275\320\276_\320\2625_5523_\320\264\320\273\321\217_64_\321\201\320\265\321\200\320\262\320\265\321\200\321\203.sql"
+?? "../../../../../../Downloads/Telegram Desktop/NEW_\320\237\320\273\320\260\321\202\320\276\321\201\320\277\321\200\320\276\320\274\320\276\320\266\320\275\321\226\321\201\321\202\321\214_+_\320\274\320\260\320\271\320\275\320\276_\320\2625_5523_\320\264\320\273\321\217_64_\321\201\320\265\321\200\320\262\320\265\321\200\321\203_\320\234\320\220\320\231\320\235\320\236.sql"
+?? "../../../../../../Downloads/Telegram Desktop/NP_Narusna geometrui.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Nevynitsyn_lab1.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Norway_and_Sweden.docx"
+?? "../../../../../../Downloads/Telegram Desktop/OptPrice2026.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/P1290420.JPG"
+?? "../../../../../../Downloads/Telegram Desktop/PP-2026-003-004.ppt"
+?? "../../../../../../Downloads/Telegram Desktop/Part12026.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/PicsArt_06-14-02.08.04.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/Price_opt _vid10_01.04.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/PyCharmMiscProject.zip"
+?? "../../../../../../Downloads/Telegram Desktop/REIeSTR_BORZhNYKIV_dlia_druku_DF_29_12_2025_M_nova_redaktsiia (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/REIeSTR_BORZhNYKIV_dlia_druku_DF_29_12_2025_M_nova_redaktsiia.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/REIeSTR_BORZhNYKIV_dlia_druku_DF_29_12_2025_T_nova_redaktsiia (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/REIeSTR_BORZhNYKIV_dlia_druku_DF_29_12_2025_T_nova_redaktsiia.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/RPC_\320\244\320\260\320\272\321\202\320\276\321\200\321\226\320\275\320\263_\320\277\320\260\321\200\321\202\320\275\320\265\321\200\321\201_\320\267_\320\275\321\203\320\274\320\265\321\200\320\260\321\206\321\226\321\224\321\216_\320\274\321\226\321\201\321\217\321\206\321\226\320\262_0_60.sql"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab1_Hmytron.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab2_Hmytron.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab2_Kulik.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab3_Hmytron.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab3_Kulik (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab3_Kulik.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab4_Hmytron.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab4_Kulik.docx"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab4_Kulik.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab5_Hmytron.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab5_Kulik.docx.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab5_Kulik.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab5_Lazorenko (1).docx"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab6_Kulik.docx.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab6_Lazorenko.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab7_Kulik.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SAP_lab7_Lazorenko.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/SQL \320\267\320\260\320\262\320\264\320\260\320\275\320\275\321\217 (2).docx"
+?? "../../../../../../Downloads/Telegram Desktop/SQL \320\267\320\260\320\262\320\264\320\260\320\275\320\275\321\217.docx"
+?? "../../../../../../Downloads/Telegram Desktop/Screenshot 2025-12-27 at 01.03.28.png"
+?? "../../../../../../Downloads/Telegram Desktop/TERM.rdp"
+?? "../../../../../../Downloads/Telegram Desktop/Taryfy_na_dodatkovi_poslugy_po_kredytakh_fizychnykh_osib_1_02_2024 (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Taryfy_na_dodatkovi_poslugy_po_kredytakh_fizychnykh_osib_1_02_2024.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Test new_\320\267\320\260\320\264\320\260\321\207\321\226 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/Test new_\320\267\320\260\320\264\320\260\321\207\321\226 (3).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/Test new_\320\267\320\260\320\264\320\260\321\207\321\226 (4).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/Test new_\320\267\320\260\320\264\320\260\321\207\321\226.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/Test.hs"
+?? "../../../../../../Downloads/Telegram Desktop/The Battle Against Spam.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_01_CompSys.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_02_1 OpenMP.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_02_2 OpenMP.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_02_3 OpenMP.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_03_1 MPIch1.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_03_2 MPIch2.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_03_3 MPIch3.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_03_4 MPIch4.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_04_Topology.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_05_MeasureParallel.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_06_ModelParallel.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_07_CritSect.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_08_Barrier.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_09_DisribTime.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/Theme_10_DisribAlg.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/U3_MDBS_Colloc_Questions_2024.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/U3_MDBS_Colloc_\342\204\2261_\320\222\321\202\321\200_12_11_2024 (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/U3_MDBS_Colloc_\342\204\2261_\320\222\321\202\321\200_12_11_2024+.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/U3_MDBS_Colloc_\342\204\2261_\320\222\321\202\321\200_12_11_2024.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/_receipt-605111820604.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/_receipt-607018517088.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/audio_2026-04-15_14-16-52.ogg"
+?? "../../../../../../Downloads/Telegram Desktop/audio_2026-04-15_15-53-50.ogg"
+?? "../../../../../../Downloads/Telegram Desktop/avg-uniq.sql"
+?? "../../../../../../Downloads/Telegram Desktop/combined_result (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/combined_result.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/cs_lab2_Artem_Kulik.docx"
+?? "../../../../../../Downloads/Telegram Desktop/dcp_lab4_Kulik_Artem.docx"
+?? "../../../../../../Downloads/Telegram Desktop/djinni_co.pdf (1).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/dsp_4_slides.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/dsp_book2011-1.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/dsp_lab1_Kulik_Artem.docx"
+?? "../../../../../../Downloads/Telegram Desktop/dsp_lab1_Yaroslav_Ischyk.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/dsp_question2025.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/eda_question2025_zalik.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/fp_lab1_Kulik_Artem.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/fp_lab1_Yaroslav_Ischyk.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/htdocs (2).7z"
+?? "../../../../../../Downloads/Telegram Desktop/htdocs (3).7z"
+?? "../../../../../../Downloads/Telegram Desktop/htdocs.7z"
+?? "../../../../../../Downloads/Telegram Desktop/image (2).png"
+?? "../../../../../../Downloads/Telegram Desktop/image (3).png"
+?? "../../../../../../Downloads/Telegram Desktop/image (4).png"
+?? "../../../../../../Downloads/Telegram Desktop/image (5).png"
+?? "../../../../../../Downloads/Telegram Desktop/image.png"
+?? "../../../../../../Downloads/Telegram Desktop/image_2025-11-06_13-40-31.png"
+?? "../../../../../../Downloads/Telegram Desktop/image_2025-11-10_18-12-57.png"
+?? "../../../../../../Downloads/Telegram Desktop/image_2025-11-10_18-14-09.png"
+?? "../../../../../../Downloads/Telegram Desktop/image_2025-11-11_15-19-53.png"
+?? "../../../../../../Downloads/Telegram Desktop/image_2025-12-03_15-44-28.png"
+?? "../../../../../../Downloads/Telegram Desktop/image_2025-12-31_09-46-31.png"
+?? "../../../../../../Downloads/Telegram Desktop/image_2026-01-09_16-20-31.png"
+?? "../../../../../../Downloads/Telegram Desktop/image_2026-01-12_12-58-44.png"
+?? "../../../../../../Downloads/Telegram Desktop/inzhenerna_grafika_chastina_1.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/kurcova-2024.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/lab-10.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/lab-11.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/lab01-04-002.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/lab05-09-017.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/lab1.rar"
+?? "../../../../../../Downloads/Telegram Desktop/lab12-new.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/lab13.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/lab1_Ischyk.docx"
+?? "../../../../../../Downloads/Telegram Desktop/lab1_Ischyk.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/lab2_pp.rar"
+?? "../../../../../../Downloads/Telegram Desktop/lab2_pp/"
+?? "../../../../../../Downloads/Telegram Desktop/lab3.docx"
+?? "../../../../../../Downloads/Telegram Desktop/lab3.rar"
+?? "../../../../../../Downloads/Telegram Desktop/lab4 (2).docx"
+?? "../../../../../../Downloads/Telegram Desktop/lab4.docx"
+?? "../../../../../../Downloads/Telegram Desktop/lab4_pp.rar"
+?? "../../../../../../Downloads/Telegram Desktop/lab4_pp/"
+?? "../../../../../../Downloads/Telegram Desktop/lab5_pp.rar"
+?? "../../../../../../Downloads/Telegram Desktop/lab6.docx"
+?? "../../../../../../Downloads/Telegram Desktop/lab7.docx"
+?? "../../../../../../Downloads/Telegram Desktop/laba1 (2).docx"
+?? "../../../../../../Downloads/Telegram Desktop/laba1.docx"
+?? "../../../../../../Downloads/Telegram Desktop/menu_Kyiv_a3_lico_UKR_Cola.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/photo_10_2026-01-27_18-19-08.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_1_2025-11-25_09-13-20.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_1_2026-01-27_18-19-08.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_1_2026-03-11_14-31-45.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2025-06-20_15-05-42.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2025-06-20_15-05-48.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2025-06-20_15-05-51.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2025-09-17_16-27-36.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2025-09-17_16-27-38.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2025-09-17_16-27-42.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2025-09-17_16-27-43.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2025-09-17_16-39-56.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2025-12-03_21-36-37.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2025-12-29_16-11-42.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2026-04-15_19-02-50.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2_2025-11-25_09-13-20.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2_2026-01-27_18-19-08.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_2_2026-03-11_14-31-45.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_3_2025-11-25_09-13-20.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_3_2026-01-27_18-19-08.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_3_2026-03-11_14-31-45.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_4_2025-11-25_09-13-20.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_4_2026-01-27_18-19-08.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_4_2026-03-11_14-31-45.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_5_2026-01-27_18-19-08.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_5_2026-03-11_14-31-45.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_6_2026-01-27_18-19-08.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_6_2026-03-11_14-31-45.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_7_2026-01-27_18-19-08.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_8_2026-01-27_18-19-08.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/photo_9_2026-01-27_18-19-08.jpg"
+?? "../../../../../../Downloads/Telegram Desktop/pro_lab5_Yaroslav_Ischyk.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/psc_lab1_Yaroslav_Ischyk (3).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/ptca_lab3_Kulik.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/pv925.sql"
+?? "../../../../../../Downloads/Telegram Desktop/pv927.local.com.zip"
+?? "../../../../../../Downloads/Telegram Desktop/report.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/rrr.7z"
+?? "../../../../../../Downloads/Telegram Desktop/script_en.docx"
+?? "../../../../../../Downloads/Telegram Desktop/terminal.rdp"
+?? "../../../../../../Downloads/Telegram Desktop/untitled1.7z"
+?? "../../../../../../Downloads/Telegram Desktop/untitled1.rar"
+?? "../../../../../../Downloads/Telegram Desktop/users.json"
+?? "../../../../../../Downloads/Telegram Desktop/~$new_\320\267\320\260\320\264\320\260\321\207\321\226_\320\260\321\200\321\202.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/~$\320\273\321\226\320\272 \320\277\321\203\320\275\320\272\321\202 8 (2).doc"
+?? "../../../../../../Downloads/Telegram Desktop/~$\320\273\321\226\320\272 \320\277\321\203\320\275\320\272\321\202 8.doc"
+?? "../../../../../../Downloads/Telegram Desktop/~$\321\203\321\200\321\201\320\276\320\262\320\260.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\204\320\262\321\202\321\203\321\210\320\265\320\275\320\272\320\276, \320\275.\320\262. \320\277\321\200\320\260\320\272\321\202\320\270\320\272\320\260, \320\267\320\262\321\226\321\202.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\223 \320\232\321\203\320\273\321\226\320\272 \320\273\320\260\320\2611.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\223 \320\232\321\203\320\273\321\226\320\272 \320\273\320\260\320\2616.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\223 \320\242\320\270\321\211\320\265\320\275\320\272\320\276 \320\273\320\260\320\2611.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\223 \320\242\320\270\321\211\320\265\320\275\320\272\320\276 \320\273\320\260\320\2615.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\223 \320\242\320\270\321\211\320\265\320\275\320\272\320\276 \320\273\320\260\320\2616.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\223 \320\272\321\200 \320\232\321\203\320\273\321\226\320\272.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\237\320\235 \320\275\320\260 \320\277\320\265\321\200\320\265\320\262\321\226\321\200\320\272\321\203 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\237\320\235 \320\275\320\260 \320\277\320\265\321\200\320\265\320\262\321\226\321\200\320\272\321\203 (3).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\237\320\235 \320\275\320\260 \320\277\320\265\321\200\320\265\320\262\321\226\321\200\320\272\321\203 (4).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\237\320\235 \320\275\320\260 \320\277\320\265\321\200\320\265\320\262\321\226\321\200\320\272\321\203 (5).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\237\320\235 \320\275\320\260 \320\277\320\265\321\200\320\265\320\262\321\226\321\200\320\272\321\203 (6).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\237\320\235 \320\275\320\260 \320\277\320\265\321\200\320\265\320\262\321\226\321\200\320\272\321\203.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260 \320\263\321\200\320\260\321\204\321\226\320\272\320\260. Lab2.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260 \320\263\321\200\320\260\321\204\321\226\320\272\320\260. Lab3.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260 \320\263\321\200\320\260\321\204\321\226\320\272\320\260.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260_\320\263\321\200\320\260\321\204\321\226\320\272\320\260_\320\273\320\260\320\261\320\260_1_\320\262\320\260\321\200\321\226\320\260\320\275\321\202\320\270 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260_\320\263\321\200\320\260\321\204\321\226\320\272\320\260_\320\273\320\260\320\261\320\260_1_\320\262\320\260\321\200\321\226\320\260\320\275\321\202\320\270.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260_\320\263\321\200\320\260\321\204\321\226\320\272\320\260_\320\273\320\260\320\261\320\260_2_\320\262\320\260\321\200\321\226\320\260\320\275\321\202\320\270 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260_\320\263\321\200\320\260\321\204\321\226\320\272\320\260_\320\273\320\260\320\261\320\260_2_\320\262\320\260\321\200\321\226\320\260\320\275\321\202\320\270.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260_\320\263\321\200\320\260\321\204\321\226\320\272\320\260_\320\273\320\260\320\261\320\260_3_\320\262\320\260\321\200\321\226\320\260\320\275\321\202\320\270.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260_\320\263\321\200\320\260\321\204\321\226\320\272\320\260_\320\273\320\260\320\261\320\260_4_\320\262\320\260\321\200\321\226\320\260\320\275\321\202\320\270.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260_\320\263\321\200\320\260\321\204\321\226\320\272\320\260_\320\273\320\260\320\261\320\260_5_\320\262\320\260\321\200\321\226\320\260\320\275\321\202\320\270_.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\220\320\222\320\220\320\235\320\241_\320\232\320\240\320\225\320\224\320\230\320\242_\320\224\320\276\321\205\321\226\320\264_\320\234\320\260\320\271\320\275\320\276_\320\234\320\260\321\210\320\270\320\275\320\270.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\220\320\275\320\260\320\273\321\226\320\267_\320\272\321\203\320\277\320\273\320\265\320\275\320\270\321\205_\320\277\320\276\321\200\321\202\321\204\320\265\320\273\320\265\320\271_\320\277\320\273\320\260\321\202\320\276\321\201\320\277\321\200\320\276\320\274\320\276\320\266\320\275\321\226\321\201\321\202\321\214_\321\202\320\260_\320\274\320\260\320\271\320\275\320\276.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\220\320\275\320\260\320\273\321\226\320\267_\320\272\321\203\320\277\320\273\320\265\320\275\320\270\321\205_\320\277\320\276\321\200\321\202\321\204\320\265\320\273\320\265\320\271_\320\277\320\273\320\260\321\202\320\276\321\201\320\277\321\200\320\276\320\274\320\276\320\266\320\275\321\226\321\201\321\202\321\214_\321\202\320\260_\320\274\320\260\320\271\320\275\320\276\320\220\320\242\320\236,\320\232\321\200\320\270\320\274,_\320\235\320\265\320\262\320\270\320\267\320\275\320\260\321\207\320\265\320\275\320\265.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\220\321\200\321\205\321\226\321\202\320\265\320\272\321\202\321\203\321\200\320\260_\320\260\320\263\320\265\320\275\321\202\320\275\320\276\321\227_\321\201\320\270\321\201\321\202\320\265\320\274\320\270.md"
+?? "../../../../../../Downloads/Telegram Desktop/\320\221\320\270\320\273\320\265\321\202\320\270 \320\277\320\276 \320\272\320\276\320\274\320\277 \320\273\320\276\320\263 2023 (2).doc"
+?? "../../../../../../Downloads/Telegram Desktop/\320\221\320\270\320\273\320\265\321\202\320\270 \320\277\320\276 \320\272\320\276\320\274\320\277 \320\273\320\276\320\263 2023.doc"
+?? "../../../../../../Downloads/Telegram Desktop/\320\221\321\203\320\273\320\270 \320\262 \321\200\320\276\320\261\320\276\321\202\321\226 (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\221\321\203\320\273\320\270 \320\262 \321\200\320\276\320\261\320\276\321\202\321\226.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\222\320\260\321\201\320\270\320\273\320\265\320\275\320\272\320\276 \320\220.\320\223. \320\267\320\262\321\226\321\200\320\272\320\260.xls"
+?? "../../../../../../Downloads/Telegram Desktop/\320\222\320\275\320\265\321\201\321\202\320\270 \320\262 \320\241\320\233_\320\262\321\226\320\264\320\274\321\226\321\202\320\272\320\270 \320\262 \321\200\320\265\321\224\321\201\321\202\321\200\321\226.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\223\320\274\320\270\321\202\321\200\320\276\320\275\321\214 \320\256\320\273\321\226\321\217_\320\277\321\226\320\264\321\201\321\203\320\274\320\272\320\276\320\262\320\260 \321\200\320\276\320\261\320\276\321\202\320\260.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\223\320\276\320\273\321\203\320\261\321\206\320\276\320\262\320\260_\320\277\321\200\320\260\320\272\321\202\320\270\320\272\320\260.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\223\320\276\320\273\321\203\320\261\321\206\320\276\320\262\320\260_\320\277\321\200\320\260\320\272\321\202\320\270\320\272\320\260.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\223\321\200\320\260\321\204\321\226\320\272_\320\273\320\260\320\261\320\276\321\200\320\260\321\202\320\276\321\200\320\275\320\270\321\205_\320\232\321\200\320\260\320\274\320\276\320\262_2_\321\201\320\265\320\274\320\265\321\201\321\202\321\200_4_\320\272\321\203\321\200\321\201.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\224\320\267\320\262\321\226\320\275\320\272\320\270_\321\226_\320\277\320\273\320\260\321\202\320\265\320\266\321\226_\320\244\320\260\320\272\321\202\320\276\321\200\321\226\320\275\320\263_\320\277\320\260\321\200\321\202\320\275\320\265\321\200\321\201_\320\267_\320\275\321\203\320\274\320\265\321\200\320\260\321\206\321\226\321\224\321\216_\320\274\321\226\321\201\321\217\321\206\321\226\320\262_0_60.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\224\320\270\320\277\320\273\320\276\320\274_\320\232\320\276\320\261\320\265\321\200\320\275\321\226\320\272_\320\241_\320\241 2.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\224\320\270\320\277\320\273\320\276\320\274_\320\232\320\276\320\261\320\265\321\200\320\275\321\226\320\272_\320\241_\320\241.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\224\320\270\320\277\320\273\320\276\320\274_\320\232\320\276\320\261\320\265\321\200\320\275\321\226\320\272_\320\241_\320\241.pdf.zip"
+?? "../../../../../../Downloads/Telegram Desktop/\320\224\320\276\320\264\320\260\321\202\320\276\320\272_1_1_\321\200\320\265\321\224\321\201\321\202\321\200_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_28_11_2025_\320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\224\320\276\320\264\320\260\321\202\320\276\320\272_1_1_\321\200\320\265\321\224\321\201\321\202\321\200_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_28_11_2025_\320\263\320\276\321\202\320\276\320\262\320\276_\320\277\320\265\321\200\320\265\321\200\320\276\320\261\320\273\320\265\320\275\321\226_\320\276\320\264\320\270\320\275\320\270\321\207\320\275\321\226.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\224\320\276\320\264\320\260\321\202\320\276\320\272_1_\320\265\320\273\320\265\320\272\321\202\321\200\320\276\320\275\320\275\320\270\320\271_\321\200\320\265\321\224\321\201\321\202\321\200_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_28_11_2025_\320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\224\321\226\321\227 \321\202\320\260 \321\201\320\277\321\200\320\276\320\261\320\270_\320\206\320\237\320\235.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\224\321\226\321\227 \321\202\320\260 \321\201\320\277\321\200\320\276\320\261\320\270_\320\235\320\232\320\241.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\224\321\226\321\227.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\225\320\272\320\267\320\221\321\226\320\2730 (\320\250\320\260\320\261\320\273\320\276\320\275).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\225\321\204\320\265\320\272\321\202\320\270\320\262\320\275\321\226\321\201\321\202\321\214_\320\234\321\226\320\273\320\276\320\260\320\275_\320\242\320\265\320\275\320\263\320\276_22_10 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\225\321\204\320\265\320\272\321\202\320\270\320\262\320\275\321\226\321\201\321\202\321\214_\320\234\321\226\320\273\320\276\320\260\320\275_\320\242\320\265\320\275\320\263\320\276_22_10.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\227\320\260\320\263\320\260\320\273\321\214\320\275\320\270\320\271 \320\277\321\200\320\276\320\263\320\275\320\276\320\267.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\227\320\260\320\263\320\260\320\273\321\214\320\275\321\226_\320\262\320\270\320\274\320\276\320\263\320\270_\321\211\320\276\320\264\320\276_\320\276\321\204\320\276\321\200\320\274\320\273\320\265\320\275\320\275\321\217_\320\273\320\260\320\261\320\276\321\200\320\260\321\202\320\276\321\200\320\275\320\270\321\205_\321\200\320\276\320\261\321\226\321\202.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\227\320\262\321\226\321\202_ \320\277\321\200\320\260\320\272\321\202\320\270\320\272\320\260.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\227\320\275\321\226\320\274\320\276\320\272 \320\265\320\272\321\200\320\260\320\275\320\260 2025-01-20 \320\276 11.26.18.png"
+?? "../../../../../../Downloads/Telegram Desktop/\320\227\320\275\321\226\320\274\320\276\320\272 \320\265\320\272\321\200\320\260\320\275\320\260 2025-01-20 \320\276 11.29.16.png"
+?? "../../../../../../Downloads/Telegram Desktop/\320\230\320\264\320\265\321\217_\320\261\320\260\320\275\320\272,_\320\262\320\260\321\200\320\270\320\260\320\275\321\202_\320\264\320\276\320\273\320\263\320\260_\320\261\320\265\320\267_\320\272\320\276\320\274\320\270\321\201\321\201\320\270\320\271 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\230\320\264\320\265\321\217_\320\261\320\260\320\275\320\272,_\320\262\320\260\321\200\320\270\320\260\320\275\321\202_\320\264\320\276\320\273\320\263\320\260_\320\261\320\265\320\267_\320\272\320\276\320\274\320\270\321\201\321\201\320\270\320\271.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\224 \320\241\320\220\320\221\320\206\320\220\320\250\320\222\320\206\320\233\320\206 (1).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\246+_\320\224\320\265\320\271\321\201\321\202\320\262\320\270\321\217_\321\201_\320\274\320\265\321\201\321\217\321\206\320\260\320\274\320\270,_\321\201_\320\272\320\276\321\200\321\200\320\265\320\272\321\202\320\275\321\213\320\274_\321\204\320\276\321\200\320\262\320\260\321\200\320\264\320\276\320\274_\342\200\224_60_\320\275\320\276\320\262\320\270\320\271.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\246_\321\201_\320\272\320\276\320\275\321\202\320\260\320\272\321\202\320\275\320\276\321\201\321\202\321\214\321\216_\321\201_18_\320\263\320\276\320\264\320\260 \320\277\320\276 2025 (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\246_\321\201_\320\272\320\276\320\275\321\202\320\260\320\272\321\202\320\275\320\276\321\201\321\202\321\214\321\216_\321\201_18_\320\263\320\276\320\264\320\260 \320\277\320\276 2025.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\275\320\270\320\263\320\2602.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-003 (1).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-003.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-004 (1) (2).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-004 (1).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-004 (2).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-004.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-006 (1).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-006 (2).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-006 (3).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-006.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-007 (1).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-007.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-008 (1).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-008.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-009 (1).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-009 (2).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-009.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-010.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602025-011.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602026-005 (2).pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602026-005.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\274\320\277'\321\216\321\202\320\265\321\200\320\275\320\260 \320\233\320\276\320\263i\320\272\320\2602935-010.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\277\320\260\320\271\320\273\320\276\321\202_\320\264\320\276\321\205\320\276\320\264\320\270_\320\262\320\270\321\202\321\200\320\260\321\202\320\270_\320\277\320\273\320\260\320\275_\321\204\320\260\320\272\321\202.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\277\320\270\321\217_\320\237\320\276\321\200\321\202\321\204\320\265\320\273\321\214_7092150f_79ec_4ce3_9186_3fca219784d2_1.xlsb"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\277\321\226\321\217 __FOT3478.JPG_"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\277\321\226\321\217 __FOT3479.JPG_"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\277\321\226\321\217 __FOT3498.JPG_"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\320\276\320\277\321\226\321\217 __FOT3599.JPG_"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\321\200\320\265\320\264\320\270\321\202_\320\237\320\273\321\216\321\201_\320\276\320\261\320\275\320\276\320\262\320\260_\320\265\321\204\320\265\320\272\321\202\320\270\320\262\320\275\320\276\321\201\321\202\321\226_\320\267\320\260_RNumber (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\321\200\320\265\320\264\320\270\321\202_\320\237\320\273\321\216\321\201_\320\276\320\261\320\275\320\276\320\262\320\260_\320\265\321\204\320\265\320\272\321\202\320\270\320\262\320\275\320\276\321\201\321\202\321\226_\320\267\320\260_RNumber.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\321\200\320\265\320\264\320\270\321\202_\320\237\320\273\321\216\321\201_\320\276\320\261\320\275\320\276\320\262\320\260_\320\265\321\204\320\265\320\272\321\202\320\270\320\262\320\275\320\276\321\201\321\202\321\226_\320\267\320\260_RNumber_2 (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\321\200\320\265\320\264\320\270\321\202_\320\237\320\273\321\216\321\201_\320\276\320\261\320\275\320\276\320\262\320\260_\320\265\321\204\320\265\320\272\321\202\320\270\320\262\320\275\320\276\321\201\321\202\321\226_\320\267\320\260_RNumber_2.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\321\203\321\200\321\201\320\276\320\262\320\260_\321\200\320\276\320\261\320\276\321\202\320\260_\320\232\320\243\320\233\320\206\320\232_\320\220\321\200\321\202\320\265\320\274.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\321\226\320\273\321\214\320\272\321\226\321\201\321\202\321\214 \320\264\321\226\320\271 \320\261\320\265\320\267\320\267\320\260\321\201\321\202\320\260\320\262\320\275\320\270\320\271 (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\321\226\320\273\321\214\320\272\321\226\321\201\321\202\321\214 \320\264\321\226\320\271 \320\261\320\265\320\267\320\267\320\260\321\201\321\202\320\260\320\262\320\275\320\270\320\271 (3).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\321\226\320\273\321\214\320\272\321\226\321\201\321\202\321\214 \320\264\321\226\320\271 \320\261\320\265\320\267\320\267\320\260\321\201\321\202\320\260\320\262\320\275\320\270\320\271.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\232\321\226\320\273\321\214\320\272\321\226\321\201\321\202\321\214_\320\264\321\226\320\271_\320\261\320\265\320\267\320\267\320\260\321\201\321\202\320\260\320\262\320\275\320\270\320\271_\321\201\320\265\321\200\320\277\320\265\320\275\321\214_2025.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\233\320\260\320\261\320\2605.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\233\320\260\320\261\320\2606.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\233\320\260\320\261\320\2607.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\233\320\260\320\261\320\276\321\200\320\260\321\202\320\276\321\200\320\275\320\260_\321\200\320\276\320\261\320\276\321\202\320\260_4_\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260_\320\263\321\200\320\260\321\204\321\226\320\272\320\260.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\233\320\265\320\272\321\206i\321\217 ptca 2025 1-2.ppt"
+?? "../../../../../../Downloads/Telegram Desktop/\320\233\320\270\321\201\321\202 Microsoft Excel.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\233\320\276\320\260\320\275\321\226_\320\234\320\270\320\273\320\276\320\260\320\275_7.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\234\320\232\320\240 1 (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\234\320\232\320\240 1.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\234\320\232\320\240 2.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\234\320\232\320\240.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\234\320\232\320\2401_\320\232\320\276\320\274\320\260\320\275\320\264\320\2602_AccessControl_RBACManager_UI.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\234\320\265\321\202\320\276\320\264\320\222\320\272\320\260\320\267\321\226\320\262\320\272\320\270\320\241\320\220\320\237_\320\233\320\240_Odoo (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\234\320\265\321\202\320\276\320\264\320\222\320\272\320\260\320\267\321\226\320\262\320\272\320\270\320\241\320\220\320\237_\320\233\320\240_Odoo (3).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\234\320\265\321\202\320\276\320\264\320\222\320\272\320\260\320\267\321\226\320\262\320\272\320\270\320\241\320\220\320\237_\320\233\320\240_Odoo.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\234\321\226\320\271 \320\275\320\260\320\271\320\262\320\260\320\266\320\273\320\270\320\262\321\226\321\210\320\270\320\271 \321\204\320\260\320\271\320\273.txt.lnk"
+?? "../../../../../../Downloads/Telegram Desktop/\320\234\321\226\320\273\320\276\320\260\320\275_\320\276\320\261\320\275\320\276\320\262\320\260_\320\265\321\204\320\265\320\272\321\202\320\270\320\262\320\275\320\276\321\201\321\202\321\226_\320\267\320\260_RNumber (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\234\321\226\320\273\320\276\320\260\320\275_\320\276\320\261\320\275\320\276\320\262\320\260_\320\265\321\204\320\265\320\272\321\202\320\270\320\262\320\275\320\276\321\201\321\202\321\226_\320\267\320\260_RNumber.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\235\320\260 \320\277\320\265\321\200\320\265\320\262\321\226\321\200\320\272\321\203_\321\204\321\226\320\275 \320\260\320\277_2811 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\235\320\260 \320\277\320\265\321\200\320\265\320\262\321\226\321\200\320\272\321\203_\321\204\321\226\320\275 \320\260\320\277_2811.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\235\320\260\320\272\320\260\320\267_\320\277\321\200\320\276_\320\262\320\275\320\265\321\201\320\265\320\275\320\275\321\217_\320\267\320\274\321\226\320\275_\320\264\320\276_\320\277\320\276\320\273\320\276\320\266\320\265\320\275\321\214_\321\204\320\260\320\272\321\203\320\273\321\214\321\202\320\265\321\202\321\226\320\262_\321\202\320\260_\321\226\320\275\321\201\321\202\320\270\321\202\321\203\321\202\321\226\320\262_\321\211\320\276\320\264\320\276.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\235\320\276\320\262\321\213\320\271 \320\264\320\276\320\272\321\203\320\274\320\265\320\275\321\202 (1).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\235\320\276\320\262\321\213\320\271 \321\202\320\265\320\272\321\201\321\202\320\276\320\262\321\213\320\271 \320\264\320\276\320\272\321\203\320\274\320\265\320\275\321\202.txt"
+?? "../../../../../../Downloads/Telegram Desktop/\320\236\320\275\320\276\320\262\320\273\320\265\320\275\320\260_\320\277\320\273\320\260\321\202\320\276\321\201\320\277\320\273\320\276\320\274\320\276\320\266\320\275\321\226\321\201\321\202\321\214_\320\220\320\262\320\265\320\275\321\202\321\203\321\201.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\236\321\202\321\200\320\260\320\261\320\276\321\202\320\260\320\275\320\275\320\276\320\265_\320\262\321\200\320\265\320\274\321\217_\320\277\320\276_\321\200\320\265\320\265\321\201\321\202\321\200\320\260\320\274_\320\267\320\260_\320\277\320\265\321\200\320\270\320\276\320\264_68 (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\236\321\202\321\200\320\260\320\261\320\276\321\202\320\260\320\275\320\275\320\276\320\265_\320\262\321\200\320\265\320\274\321\217_\320\277\320\276_\321\200\320\265\320\265\321\201\321\202\321\200\320\260\320\274_\320\267\320\260_\320\277\320\265\321\200\320\270\320\276\320\264_68.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\236\321\206\321\226\320\275\320\272\320\270  \320\241\320\220 (2).docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\236\321\206\321\226\320\275\320\272\320\270  \320\241\320\220 (3).docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\236\321\206\321\226\320\275\320\272\320\270  \320\241\320\220.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\236\321\206\321\226\320\275\320\272\320\270 \320\263\321\200\321\203\320\277\320\270 \320\241\320\220.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\236\321\211\320\260\320\264.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\222\320\241 \320\274\320\276\320\264\321\203\320\273\321\214 1.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\237_\320\242\320\270\321\211\320\265\320\275\320\272\320\276_\320\273\320\260\320\2611.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\240\320\236 \320\232\321\203\320\273\321\226\320\272 \320\220\321\200\321\202\320\265\320\274 3.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\240\320\236_\320\233\320\260\320\2614.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\242\320\246\320\220 5.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\260\321\201\320\277\320\276\321\200\321\202 \320\260\320\272\321\202\320\270\320\262\321\203.xlsx.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\265\321\200\320\265\320\262\321\226\321\200\320\272\320\260_\320\235\320\260\321\217\320\262\320\275\320\276\321\201\321\202\321\226_\320\234\320\260\320\271\320\275\320\260.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\265\321\200\320\265\320\262\321\226\321\200\320\272\320\260_\320\235\320\260\321\217\320\262\320\275\320\276\321\201\321\202\321\226_\320\234\320\260\321\210\320\270\320\275.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\265\321\200\320\265\320\262\321\226\321\200\320\272\320\260_\320\237\320\273\320\260\321\202\320\276\321\201\320\277\321\200\320\276\320\274\320\276\320\266\320\275\321\226\321\201\321\202\321\214_\320\264\320\273\321\217_64_\321\201\320\265\321\200\320\262\320\265\321\200\321\203_\320\275\320\276\320\262\320\270\320\271_Outstending (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\265\321\200\320\265\320\262\321\226\321\200\320\272\320\260_\320\237\320\273\320\260\321\202\320\276\321\201\320\277\321\200\320\276\320\274\320\276\320\266\320\275\321\226\321\201\321\202\321\214_\320\264\320\273\321\217_64_\321\201\320\265\321\200\320\262\320\265\321\200\321\203_\320\275\320\276\320\262\320\270\320\271_Outstending.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\265\321\200\320\265\320\273\321\226\320\272_\321\200\320\265\321\224\321\201\321\202\321\200\321\226\320\262_\320\275\320\260_\320\232\320\246_\320\261\320\265\320\267\320\267\320\260\321\201\321\202\320\260\320\262\320\275\321\226.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\265\321\207\320\260\321\202\320\275\320\270\320\271 \321\200\320\265\321\224\321\201\321\202\321\200 \320\234\321\226\320\273\320\276\320\260\320\275_\320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\265\321\207\320\260\321\202\320\275\320\270\320\271 \321\200\320\265\321\224\321\201\321\202\321\200 \320\242\320\265\320\275\320\263\320\276_\320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\270\321\202\320\260\320\275\320\275\321\217.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275 \320\220\320\262\320\260\320\275\321\201 \320\232\321\200\320\265\320\264\320\270\321\202(\320\276\320\277\320\265\321\200 \320\261\321\226\320\267\320\275\320\265\321\201).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275_\320\244\320\260\320\272\321\202_\320\241\321\226\321\202\321\226_\320\244\321\226\320\275\320\260\320\275\321\201,_\320\241\320\265\320\273\321\204\321\226,_\320\233\321\226\320\275\320\265\321\203\321\200\320\260,_\320\206\320\264\320\265\321\217,_\320\242\320\265\320\275\320\263\320\276_7.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\232\320\246 (005).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\232\320\246 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\232\320\246 (3).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\232\320\246 (4).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\232\320\246 (5).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\232\320\246 (6).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\232\320\246.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\232\320\246_.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\232\320\246_\320\220\320\262\320\265\320\275\321\202\321\203\321\201_\320\273\320\276\321\20213-14.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\232\320\246_\320\220\320\262\320\265\320\275\321\202\321\203\321\201_\320\273\320\276\321\20213.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\232\320\246_\320\241\321\226\321\202\321\226_\320\220\320\262\320\260\320\273\321\214.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\320\275\320\270 \320\277\320\276\320\264\320\260\321\207 \320\262 \321\201\321\203\320\264.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\321\202\320\265\320\266\321\226 \320\275\320\260 \320\272\320\276\320\273\320\273\320\265\320\272\321\202 \321\206\320\265\320\275\321\202\321\200 (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\321\202\320\265\320\266\321\226 \320\275\320\260 \320\272\320\276\320\273\320\273\320\265\320\272\321\202 \321\206\320\265\320\275\321\202\321\200.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\321\202\320\265\320\266\321\226 \320\277\320\276 \320\274\321\226\321\201\321\217\321\206\321\217\320\274 (MM Pay) (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\321\202\320\265\320\266\321\226 \320\277\320\276 \320\274\321\226\321\201\321\217\321\206\321\217\320\274 (MM Pay).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\321\202\320\265\320\266\321\226 \321\202\320\260 \320\272\320\276\320\274\321\226\321\201\321\226\321\217_\320\206\321\201\320\277\320\260\320\275\321\226\321\217 (2).sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\321\202\320\265\320\266\321\226 \321\202\320\260 \320\272\320\276\320\274\321\226\321\201\321\226\321\217_\320\206\321\201\320\277\320\260\320\275\321\226\321\217.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\321\202\320\276\321\201\320\277\321\200\320\276\320\274\320\276\320\266\320\275\321\226\321\201\321\202\321\214_\320\233\320\270\321\210\320\265_\320\242\320\265\320\275\320\263\320\276.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\321\202\320\276\321\201\320\277\321\200\320\276\320\274\320\276\320\266\320\275\321\226\321\201\321\202\321\214_\320\234\320\260\320\275\321\226\320\262\320\265\320\276+\320\234\320\260\320\275\321\226\321\204\320\276\321\216+\320\224\320\270\320\275\320\265\321\200\320\276+\320\221\320\273\320\260\320\263\320\276_24_04_2026.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\273\320\260\321\202\320\276\321\201\320\277\321\200\320\276\320\274\320\276\320\266\320\275\321\226\321\201\321\202\321\214_\320\242\320\260\321\201.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\276\320\264\320\260\321\207\321\226 \320\220\320\262\320\265\320\275\321\202\321\203\321\201 \320\243\320\272\321\200\320\260\321\227\320\275\320\260 \320\273\320\276\321\202\320\270 1-2.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\320\276\321\202\321\204\320\265\320\273\321\214 \320\244\320\206\320\235 \320\245 - \320\277\320\276\321\200\321\226\320\262\320\275\321\217\320\273\321\214\320\275\320\260.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\321\200\320\260\320\271\321\201-\320\273\320\270\321\201\321\202.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\321\200\320\260\320\272\321\202\320\270\320\272\320\260 1.2_\320\277\321\200\320\260\320\262\320\272\320\270.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\321\200\320\265\320\267\320\265\320\275\321\202\320\260\321\206\321\226\321\217_Beige_Loft_Kulik.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\321\200\320\265\320\267\320\265\320\275\321\202\320\260\321\206\321\226\321\217_\320\264\320\273\321\217_\320\232\320\270\321\227\320\262\321\201\321\202\320\260\321\200_09_02_2023_pdf.pptx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\321\200\320\270\320\261\321\203\321\202\320\272\320\276\320\262\321\226\321\201\321\202\321\214 \320\234\321\226\320\273\320\276\320\260\320\275\320\270_\320\242\320\265\320\275\320\263\320\276 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\321\200\320\270\320\261\321\203\321\202\320\272\320\276\320\262\321\226\321\201\321\202\321\214 \320\234\321\226\320\273\320\276\320\260\320\275\320\270_\320\242\320\265\320\275\320\263\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\321\200\320\276\320\263\320\275\320\276\320\267 \320\277\320\273\320\260\320\275\321\226\320\262 \320\232\320\246 \320\223\321\200\320\276\321\201\321\201 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\321\200\320\276\320\263\320\275\320\276\320\267 \320\277\320\273\320\260\320\275\321\226\320\262 \320\232\320\246 \320\223\321\200\320\276\321\201\321\201.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\321\200\320\276\320\265\320\272\321\202\320\270_\320\232\320\246_\320\223\320\276\320\275\321\207\320\260\321\200\320\265\320\275\320\272\320\276_\320\267\320\260_\320\276\321\201\321\202\320\260\320\275\320\275\321\226_24_\320\274\321\226\321\201.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\321\200\320\276\321\202\320\276\320\272\320\276\320\273_\321\202\320\276\321\200\320\263\320\270.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\237\321\226\320\264\321\201\321\203\320\274\320\272\320\276\320\262\320\260_ \321\200\320\276\320\261\320\276\321\202\320\260_\320\234\320\265\321\200\320\273\321\217\320\275.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\206\320\232.zip"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\206\320\232_\320\273\320\260\320\2612_\320\242\320\270\321\211\320\265\320\275\320\272\320\276.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\206\320\232_\320\273\320\260\320\2613_\320\242\320\270\321\211\320\265\320\275\320\272\320\276.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\225\320\204\320\241\320\242\320\240_\320\221\320\236\320\240\320\226\320\235\320\230\320\232\320\206\320\222_\320\262_\320\265\320\273\320\265\320\272\321\202\321\200\320\276\320\275\320\275\320\276\320\274\321\203_\320\262\320\270\320\263\320\273\321\217\320\264\321\226_\320\224\320\244_28_11_25_\320\233_\320\233\320\206\320\235\320\225\320\243\320\240\320\220_\320\244\320\237 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\225\320\204\320\241\320\242\320\240_\320\221\320\236\320\240\320\226\320\235\320\230\320\232\320\206\320\222_\320\262_\320\265\320\273\320\265\320\272\321\202\321\200\320\276\320\275\320\275\320\276\320\274\321\203_\320\262\320\270\320\263\320\273\321\217\320\264\321\226_\320\224\320\244_28_11_25_\320\233_\320\233\320\206\320\235\320\225\320\243\320\240\320\220_\320\244\320\237.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\225\320\204\320\241\320\242\320\240_\320\221\320\236\320\240\320\226\320\235\320\230\320\232\320\206\320\222_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_\320\220\320\233\320\225\320\232\320\241\320\232\320\240\320\225\320\224\320\230\320\242_\320\244\320\237_27_03_26_\320\264\320\273\321\217_\320\276\320\264\320\270\320\275\320\270\321\207\320\275\320\270\321\205.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\225\320\204\320\241\320\242\320\240_\320\221\320\236\320\240\320\226\320\235\320\230\320\232\320\206\320\222_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_\320\224\320\244_28_11_25_\320\233_\320\233\320\206\320\235\320\225\320\243\320\240\320\220_\320\244\320\237 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\225\320\204\320\241\320\242\320\240_\320\221\320\236\320\240\320\226\320\235\320\230\320\232\320\206\320\222_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_\320\224\320\244_28_11_25_\320\233_\320\233\320\206\320\235\320\225\320\243\320\240\320\220_\320\244\320\237.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\260\320\267\320\262\320\276\321\200\320\276\321\202 \321\202\320\265\320\273\320\265\321\204\320\276\320\275\320\276\320\262-\321\202\320\276\320\272\320\276 \320\274\320\276\320\261.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200 \320\275\320\260 \320\276\321\206\321\226\320\275\320\272\321\203 (\320\220\321\200\321\202\320\265\320\274) 17.09.2025 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200 \320\275\320\260 \320\276\321\206\321\226\320\275\320\272\321\203 (\320\220\321\200\321\202\320\265\320\274) 17.09.2025.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200 \320\275\320\260 \320\276\321\206\321\226\320\275\320\272\321\203 20.04.2026 Ranok.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_INST_\320\234\321\226\320\273\320\276\320\260\320\275_\320\242\320\265\320\275\320\263\320\276_\320\237\320\260\320\275\320\263\320\276_\320\220\320\274\321\226\320\263\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_PDL_\320\234\321\226\320\273\320\276\320\260\320\275.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_\320\221\320\276\321\200\320\266\320\275\320\270\320\272\321\226\320\262_1_\320\262_\320\265\320\273\320\265\320\272\321\202\321\200\320\276\320\275\320\275\320\276\320\274\321\203_\320\262\320\270\320\263\320\273\321\217\320\264\321\226_\320\224\320\244_11_12_25_\320\206\320\264\320\265\321\217_\320\221\320\260\320\275\320\272.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_\320\221\320\276\321\200\320\266\320\275\320\270\320\272\321\226\320\262_2_\320\262_\320\265\320\273\320\265\320\272\321\202\321\200\320\276\320\275\320\275\320\276\320\274\321\203_\320\262\320\270\320\263\320\273\321\217\320\264\321\226_\320\224\320\244_11_12_25_\320\206\320\264\320\265\321\217_\320\221\320\260\320\275\320\272.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_\320\221\320\276\321\200\320\266\320\275\320\270\320\272\321\226\320\262_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_1_\320\224\320\244_11_12_25_\320\206\320\264\320\265\321\217_\320\221\320\260\320\275\320\272_\320\244\320\237.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_\320\221\320\276\321\200\320\266\320\275\320\270\320\272\321\226\320\262_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_2_\320\224\320\244_11_12_25_\320\206\320\264\320\265\321\217_\320\221\320\260\320\275\320\272_\320\244\320\237.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_\320\221\320\276\321\200\320\266\320\275\320\270\320\272\321\226\320\262_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_\342\200\223_\320\221\321\226\320\225\320\273\320\224\320\266\320\270_\320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_\320\221\320\276\321\200\320\266\320\275\320\270\320\272\321\226\320\262_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_\342\200\223_\320\224\320\265\320\273\321\214\321\202\320\260_\320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_\320\221\320\276\321\200\320\266\320\275\320\270\320\272\321\226\320\262_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_\342\200\223_\320\235\320\260\320\264\321\200\320\260_\320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_\320\261\320\276\321\200\320\266\320\275\320\270\320\272\321\226\320\262_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_30_10_2025_\320\267_\320\276\320\264\320\270\320\275\320\270\321\207\320\275\320\270\320\274\320\270_\321\206\321\226\320\275\320\260\320\274\320\270.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_\320\261\320\276\321\200\320\266\320\275\320\270\320\272\321\226\320\262_\320\265\320\273\320\265\320\272\321\202\321\200\320\276\320\275\320\275\320\276\320\263\320\276_\320\244\320\260\320\272\321\202\320\276\321\200_\320\237_\320\244\320\237_20260130_\320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200_\320\264\320\273\321\217_\320\264\321\200\321\203\320\272\321\203_\320\267\320\260\320\263\320\260\320\273\321\214\320\275\320\270\320\271_\320\263\320\276\321\202\320\276\320\262\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\265\321\224\321\201\321\202\321\200\320\270 \320\220\320\221 1 \321\202\320\260 2 .xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\276\320\267\320\277\320\276\320\264\321\226\320\273_\320\267\320\260\321\205\320\270\321\201\321\202_\320\277\321\200\320\260\320\272\321\202\320\270\320\272\320\270_4_\320\272\321\203\321\200\321\201_2025_26.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\276\320\267\320\277\320\276\320\264\321\226\320\273_\320\277\321\200\320\276\320\265\320\272\321\202\321\226\320\262_\320\223\320\276\320\275\321\207\320\260\321\200\320\265\320\275\320\272\320\276_\320\221\320\265\320\273\321\203\320\263\320\260_\320\244\320\260\320\272\321\202\320\276\321\200\320\270\320\275\320\263_\320\237\320\260\321\200\321\202\320\275\320\265\321\200\321\201.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\240\320\276\320\267\321\200\320\260\321\205\321\203\320\275\320\276\320\272_\320\220\320\262\320\265\320\275\321\202\321\203\321\201_\320\243\320\272\321\200\320\260\321\227\320\275\320\260_IRR_\320\273\320\276\321\202\320\270_1_2.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\241\320\220\320\237 2\320\273\320\260\320\261 \320\242\320\270\321\211\320\265\320\275\320\272\320\276.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\241\320\225\320\234_7.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\241\320\261\320\276\321\200\321\213_PTP_RPC+\320\270\321\201\320\277\321\200\320\260\320\262+\321\201+\320\242\320\241_68_\321\200\320\260\320\267\320\261\320\270\320\262\320\272\320\260_\320\240\320\225\320\225\320\241\320\242\320\240\320\253_V1+\320\274\320\265\321\201\320\265\320\275\320\264\320\266\320\265\321\200_3.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\241\320\265\320\273\321\204\321\226 \320\237\320\273\320\260\320\275-\320\244\320\260\320\272\321\202 \320\276\320\264\320\275\320\270\320\274 \320\267\320\260\320\277\320\270\321\202\320\276\320\274.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\241\320\265\320\274\321\226\320\275\320\260\321\200 1 .docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\241\320\265\320\274\321\226\320\275\320\260\321\200 3.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\241\320\273\320\276\320\275_\321\200\320\265\321\224\321\201\321\202\321\200_16.04.2026.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\260\321\200\320\270\321\204\320\270 \320\233\320\260\320\271\321\204\321\201\320\265\320\273\320\273.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\265\320\275\320\263\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\265\321\201\321\202 excel \320\261\320\265\320\267\320\267\320\260\321\201\321\202\320\260\320\262\320\275\321\226.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\265\321\205\320\275\321\226\321\207\320\275\320\260_\320\264\320\276\320\262\321\226\320\264\320\272\320\260_\320\264\320\273\321\217_\321\201\321\202\321\203\320\264\320\265\320\275\321\202\320\260.md"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\270\320\267\320\265\321\200_\320\241\321\226\321\202\321\226 \320\244\321\226\320\275\320\260\320\275\321\201.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\270\320\267\320\265\321\200_\320\277\320\273\320\260\320\275_\320\241\321\226\321\202\321\226 \320\244\321\226\320\275\320\260\320\275\321\201.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\270\320\267\320\265\321\200\320\270 (\320\273\320\270\321\210\320\265 \320\272\320\276\320\274\321\226\321\201\321\226\321\217).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\270\321\211\320\265\320\275\320\272\320\276 \320\273\320\260\320\2617 \320\206\320\223.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\270\321\211\320\265\320\275\320\272\320\276_\320\273\320\260\320\2611 (2).pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\270\321\211\320\265\320\275\320\272\320\276_\320\273\320\260\320\2611.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\270\321\211\320\265\320\275\320\272\320\276_\320\273\320\260\320\2612_\320\237\320\222\320\241.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\270\321\211\320\265\320\275\320\272\320\276_\320\273\320\260\320\2613_\320\237\320\222\320\241.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\270\321\211\320\265\320\275\320\272\320\276_\320\273\320\260\320\2614_\320\237\320\222\320\241.pdf"
+?? "../../../../../../Downloads/Telegram Desktop/\320\242\320\276\321\200\320\263\320\270 \320\233\320\206\320\235\320\225\320\243\320\240\320\220 \320\243\320\232\320\240\320\220\320\207\320\235\320\220.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\243\320\272\321\200_\321\201\320\272\321\200\320\270\320\277\321\202.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\244\320\237 \320\264\320\273\321\217 \320\237\320\276\320\273\321\226\321\211\321\203\320\272.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\244\320\240\320\225\320\232\320\241_\320\240\320\265\320\271\321\202\320\270\320\275\320\263_\321\203\321\201\320\277\321\226\321\210\320\275\320\276\321\201\321\202\321\226_\321\203_2_\321\201\320\265\320\274_25_26_\320\264\320\276\320\264\320\260\321\202\320\276\320\272_\320\264\320\276_\321\200\321\226\321\210\320\265\320\275\320\275\321\217_20857c84.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\244\320\276\321\200\320\274\320\260_\320\240\320\265\321\224\321\201\321\202\321\200\321\203_\320\221\320\276\321\200\320\266\320\275\320\270\320\272\321\226\320\262_\320\262_\320\265\320\273\320\265\320\272\321\202\321\200\320\276\320\275\320\275\320\276\320\274\321\203_\320\262\320\270\320\263\320\273\321\217\320\264\321\226_\320\234\321\226\320\273\320\276\320\260\320\275.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\244\320\276\321\200\320\274\320\260_\320\240\320\265\321\224\321\201\321\202\321\200\321\203_\320\221\320\276\321\200\320\266\320\275\320\270\320\272\321\226\320\262_\320\262_\320\265\320\273\320\265\320\272\321\202\321\200\320\276\320\275\320\275\320\276\320\274\321\203_\320\262\320\270\320\263\320\273\321\217\320\264\321\226_\320\242\320\265\320\275\320\263\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\246\321\226\320\275\320\270 \320\234\321\226\320\273\320\276\320\260\320\275.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\247\320\260\321\201-\320\267\320\261\321\226\321\200 .sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\250\320\260\320\261\320\273\320\276\320\275_\320\275\320\260_\320\267\320\260\320\263\321\200\321\203\320\267\320\272\321\203_\321\200\320\265\320\265\321\201\321\202\321\200\320\260_\320\241\320\265\320\273\321\204\321\226_\320\244\320\237.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\250\320\260\320\261\320\273\320\276\320\275_\320\275\320\260_\320\267\320\260\320\263\321\200\321\203\320\267\320\272\321\203_\321\200\320\265\320\265\321\201\321\202\321\200\320\260_\320\244\320\232_\320\241\320\206\320\242\320\206_\320\244\320\206\320\235\320\220\320\235\320\241_\320\221\320\233\320\220\320\223\320\236,_\320\242\320\236\320\222_\320\233\320\206\320\235\320\225\320\243\320\240\320\220_\320\243\320\232\320\240\320\220\320\207\320\235\320\220.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\250\320\260\320\261\320\273\320\276\320\275_\320\275\320\260_\320\267\320\260\320\263\321\200\321\203\320\267\320\272\321\203_\321\200\320\265\320\265\321\201\321\202\321\200\320\260_\320\244\320\232_\320\241\320\206\320\242\320\206_\320\244\320\206\320\235\320\220\320\235\320\241_\320\221\320\233\320\220\320\223\320\236.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\250\320\260\320\261\320\273\320\276\320\275_\320\275\320\260_\320\267\320\260\320\263\321\200\321\203\320\267\320\272\321\203_\321\200\320\265\320\265\321\201\321\202\321\200\320\260_\320\244\320\232_\320\241\320\206\320\242\320\206_\320\244\320\206\320\235\320\220\320\235\320\241_\320\244\320\237_0212.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\250\320\260\320\261\320\273\320\276\320\275_\320\275\320\260_\320\267\320\260\320\263\321\200\321\203\320\267\320\272\321\203_\321\200\320\265\320\265\321\201\321\202\321\200\320\260_\320\244\320\232_\320\241\320\206\320\242\320\206_\320\244\320\206\320\235\320\220\320\235\320\241_\320\244\320\237_0711.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\250\320\260\320\261\320\273\320\276\320\275_\320\275\320\260_\320\267\320\260\320\263\321\200\321\203\320\267\320\272\321\203_\321\200\320\265\320\265\321\201\321\202\321\200\320\260_\320\244\320\232_\320\241\320\206\320\242\320\206_\320\244\320\206\320\235\320\220\320\235\320\241_\320\244\320\237_2511 (2).xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\250\320\260\320\261\320\273\320\276\320\275_\320\275\320\260_\320\267\320\260\320\263\321\200\321\203\320\267\320\272\321\203_\321\200\320\265\320\265\321\201\321\202\321\200\320\260_\320\244\320\232_\320\241\320\206\320\242\320\206_\320\244\320\206\320\235\320\220\320\235\320\241_\320\244\320\237_2511.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\250\320\260\320\261\320\273\320\276\320\275_\321\201\321\202\320\262\320\276\321\200\320\265\320\275\320\275\321\217_\321\200\320\265\321\224\321\201\321\202\321\200\321\226\320\262_\320\206\320\264\320\265\321\217_\320\221\320\260\320\275\320\272.xlsb"
+?? "../../../../../../Downloads/Telegram Desktop/\320\250\320\260\320\261\320\273\320\276\320\275_\321\201\321\202\320\262\320\276\321\200\320\265\320\275\320\275\321\217_\321\200\320\265\321\224\321\201\321\202\321\200\321\226\320\262_\320\234\321\226\320\273\320\276\320\260\320\275_\320\242\320\265\320\275\320\263\320\276.xlsb"
+?? "../../../../../../Downloads/Telegram Desktop/\320\250\320\260\320\261\320\273\320\276\320\275_\321\201\321\202\320\262\320\276\321\200\320\265\320\275\320\275\321\217_\321\200\320\265\321\224\321\201\321\202\321\200\321\226\320\262\320\220\320\273\320\265\320\272\321\201_xlsb.xlsb"
+?? "../../../../../../Downloads/Telegram Desktop/\320\261\320\265\320\267_\320\277\320\276\320\264\320\276\320\262\320\266\320\265\320\275\321\214_27_03_2026_\320\240\320\265\321\224\321\201\321\202\321\200_\321\203_\320\262\321\226\320\264\320\277\320\276\320\262\321\226\320\264\320\275\320\276\321\201\321\202\321\226_\320\264\320\276_\320\224\320\276\320\264\320\260\321\202\320\272\321\203_3_\320\267_\320\276\320\264\320\270\320\275\320\270\321\207\320\275\320\270\320\274\320\270.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\262\321\226\320\264\320\277\321\200\320\260\321\206\321\214\320\276\320\262\320\260\320\275\321\226 \320\263\320\276\320\264\320\270\320\275\320\270.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\262\321\226\320\264\321\201\320\276\321\202\320\272\320\270.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\264\320\267\320\262\321\226\320\275\320\272\320\270-\320\277\320\273\320\260\321\202\320\265\320\266\321\226.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\267\320\260\320\263\320\260\320\273\321\214\320\275\320\270\320\271_\320\274\320\275_+_\320\277\321\201+\321\200\321\206_+_\321\201\321\202\320\276\320\277_\320\273_+_\321\202\321\226\320\273\320\276_+_\320\260\320\262\321\202\320\276.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\267\320\260\320\263\320\260\320\273\321\214\320\275\320\270\320\271_\320\274\320\275_+_\320\277\321\201+\321\200\321\206_+_\321\201\321\202\320\276\320\277_\320\273_+_\321\202\321\226\320\273\320\276_+_\320\260\320\262\321\202\320\276_+_\321\201\320\265\320\263\320\274\320\265\320\275\321\202\320\270.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\267\320\260\320\277\321\200\320\276\321\201_\320\277\320\276_\320\264\320\265\320\271\321\201\321\202\320\262\320\270\321\217\320\274_\320\262\320\265\321\200\321\201\320\270\321\2172.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\267\320\261\321\226\321\200\320\275\320\270\320\271.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\273\320\260\320\261.7.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\274\321\226\320\273\320\276\320\260\320\275-\321\202\320\265\320\275\320\263\320\276.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\277\320\273\320\260\321\202\320\265\320\266\321\226 \320\277\320\276 \320\222\320\237 \320\277\320\276 \320\277\321\200\320\276\320\265\320\272\321\202\321\203.sql"
+?? "../../../../../../Downloads/Telegram Desktop/\320\277\320\273\320\260\321\202\320\276\321\201\320\277\321\200\320\276\320\274\320\276\320\266\320\275\321\226\321\201\321\202\321\214_15.12.2025.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\277\320\276\320\274\321\226\321\201\321\217\321\207\320\275\320\265_\320\277\320\276\320\263\320\260\321\210\320\265\320\275\320\275\321\217_\320\274\321\226\320\273\320\276\320\260\320\275_\321\202\320\265\320\275\320\263\320\276.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\277\320\276\321\201\321\226\320\261\320\275\320\270\320\272.docx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\277\321\200\320\270\320\261\321\203\321\202\320\272\320\276\320\262\321\226\321\201\321\202\321\214.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\320\277\321\203\320\275\320\263\321\224.txt"
+?? "../../../../../../Downloads/Telegram Desktop/\321\200\320\265\321\224\321\201\321\202\321\200 \320\275\320\260 \320\276\321\206\321\226\320\275\320\272\321\203 \320\233\321\226\320\275\320\265\321\203\321\200\320\260 2026.01.15.xlsx"
+?? "../../../../../../Downloads/Telegram Desktop/\321\201\320\27724_part2_lab2_Kostiuk_Maksym.pdf"
+?? "../../../../../../Downloads/Telegram Lite/"
+?? ../../../../../../Downloads/Test_Cases_and_Test_Design.pdf
+?? ../../../../../../Downloads/Testing_Session_4_DQE.pdf
+?? ../../../../../../Downloads/Titan-Quest-Anniversary-Edition-by-Igruha.torrent
+?? "../../../../../../Downloads/Untitled design.png"
+?? ../../../../../../Downloads/VC_redist.x64.exe
+?? "../../../../../../Downloads/VC_redist.x86 (1).exe"
+?? ../../../../../../Downloads/VC_redist.x86.exe
+?? ../../../../../../Downloads/VSCode-darwin-universal.dmg
+?? "../../../../../../Downloads/Zoom (1).pkg"
+?? ../../../../../../Downloads/Zoom.pkg
+?? "../../../../../../Downloads/[NNMClub.to]_Parallels Desktop 20.1.0 (55732) mac OS.dmg.torrent"
+?? "../../../../../../Downloads/[NNMClub.to]_Parallels Desktop Business Edition 19.1.1.54734 macOS.zip.torrent"
+?? "../../../../../../Downloads/[NNMClub.to]_ParallelsDesktop 19.3.0.54924.zip.torrent"
+?? ../../../../../../Downloads/__Querying_Data_with_Transact-SQL___part_01.pdf
+?? ../../../../../../Downloads/__Querying_Data_with_Transact-SQL___part_02.pdf
+?? ../../../../../../Downloads/__Querying_Data_with_Transact-SQL___part_03.pdf
+?? ../../../../../../Downloads/assets.zip
+?? ../../../../../../Downloads/assets/
+?? ../../../../../../Downloads/by_olexandria_front-master/
+?? ../../../../../../Downloads/ca3e88de-f11d-44f5-9d17-c196e614b622.xlsb
+?? ../../../../../../Downloads/chart.csv
+?? ../../../../../../Downloads/coins_group_full_script_ukr.docx
+?? ../../../../../../Downloads/coins_group_script_ukr_part1.docx
+?? ../../../../../../Downloads/components_and_data.zip
+?? "../../../../../../Downloads/day 3 (support, praise, less job).docx"
+?? "../../../../../../Downloads/day 4 (dailer).docx"
+?? "../../../../../../Downloads/day 4 (dailer).pdf"
+?? ../../../../../../Downloads/dcp_lab3_Kulik_Artem.pdf
+?? ../../../../../../Downloads/dcp_lab4_Kulik_Artem.pdf
+?? ../../../../../../Downloads/dcp_lab5_Kulik_Artem.pdf
+?? ../../../../../../Downloads/dcp_lab6_Kulik_Artem.pdf
+?? ../../../../../../Downloads/dcp_lab7_Kulik_Artem.pdf
+?? ../../../../../../Downloads/desktop.ini
+?? ../../../../../../Downloads/dsp_lab1_Kulik_Artem.pdf
+?? ../../../../../../Downloads/dsp_lab1_Yaroslav_Ischyk.docx
+?? ../../../../../../Downloads/food.xlsx
+?? "../../../../../../Downloads/fp_lab1_Kulik_Artem (1).pdf"
+?? ../../../../../../Downloads/fp_lab1_Kulik_Artem.pdf
+?? ../../../../../../Downloads/fp_lab1_Yaroslav_Ischyk.docx
+?? ../../../../../../Downloads/fp_lab2_Kulik_Artem.pdf
+?? ../../../../../../Downloads/fp_lab3_Kulik_Artem.pdf
+?? ../../../../../../Downloads/fp_lab4_Kulik_Artem.pdf
+?? ../../../../../../Downloads/full_formatted_query.sql
+?? ../../../../../../Downloads/full_program.docx
+?? ../../../../../../Downloads/full_scenario_25_points.docx
+?? ../../../../../../Downloads/github-recovery-codes.txt
+?? ../../../../../../Downloads/hot_script.docx
+?? ../../../../../../Downloads/improved_personal_organizer_schema.png
+?? ../../../../../../Downloads/index.html
+?? ../../../../../../Downloads/info.docx
+?? "../../../../../../Downloads/junior version.pdf"
+?? ../../../../../../Downloads/legend_marko_hot_audience.pdf
+?? ../../../../../../Downloads/lifelog-app-v3-complete.zip
+?? ../../../../../../Downloads/lifelog-app-v3-complete/
+?? ../../../../../../Downloads/lifelog-app-v3-final.zip
+?? ../../../../../../Downloads/lifelog-app-v3-full.zip
+?? ../../../../../../Downloads/lifelog-app-v3-progress.zip
+?? ../../../../../../Downloads/lifelog-app-v3.zip
+?? ../../../../../../Downloads/lifelog-app.zip
+?? ../../../../../../Downloads/lifelog-site-v2.zip
+?? ../../../../../../Downloads/lifelog-site-v2/
+?? ../../../../../../Downloads/lifelog-site.zip
+?? ../../../../../../Downloads/lifelog-site/
+?? ../../../../../../Downloads/load.csv
+?? ../../../../../../Downloads/mac-blu-ray-player.dmg
+?? "../../../../../../Downloads/new_\320\267\320\260\320\264\320\260\321\207\321\226_\320\263\320\276\321\202\320\276\320\262\320\265.xlsx"
+?? ../../../../../../Downloads/odoo_16.0.latest.exe
+?? ../../../../../../Downloads/pages_and_core.zip
+?? ../../../../../../Downloads/pages_and_core/
+?? "../../../../../../Downloads/personal_organizer_schema (1).png"
+?? ../../../../../../Downloads/personal_organizer_schema.png
+?? ../../../../../../Downloads/personal_organizer_table_descriptions.docx
+?? ../../../../../../Downloads/photo_2025-12-27_01-00-14.jpg
+?? ../../../../../../Downloads/photo_2026-04-15_19-03-28.jpg
+?? ../../../../../../Downloads/photo_manifest.csv
+?? ../../../../../../Downloads/pro_lab5_Kulik_Artem.docx
+?? ../../../../../../Downloads/pro_lab5_Kulik_Artem.pdf
+?? ../../../../../../Downloads/pro_lab5_Yaroslav_Ischyk.pdf
+?? ../../../../../../Downloads/program.docx
+?? "../../../../../../Downloads/psc_lab1_Kulik_Artem (1).pdf"
+?? ../../../../../../Downloads/psc_lab1_Kulik_Artem.pdf
+?? "../../../../../../Downloads/psc_lab1_Yaroslav_Ischyk (3).docx"
+?? ../../../../../../Downloads/psc_lab2_Kulik_Artem.pdf
+?? "../../../../../../Downloads/psc_lab6_Kulik_Artem (1).pdf"
+?? ../../../../../../Downloads/psc_lab6_Kulik_Artem.pdf
+?? ../../../../../../Downloads/pycharm-2026.1.1.dmg
+?? ../../../../../../Downloads/script_en.docx
+?? ../../../../../../Downloads/signal-desktop-mac-universal-7.90.0.dmg
+?? ../../../../../../Downloads/skills-main.zip
+?? ../../../../../../Downloads/skills-main/
+?? ../../../../../../Downloads/src/
+?? ../../../../../../Downloads/style_collage.jpg
+?? ../../../../../../Downloads/styled_personal_organizer_schema.png
+?? ../../../../../../Downloads/task_2.sql
+?? ../../../../../../Downloads/to-do.pdf
+?? "../../../../../../Downloads/try 2 (1).pdf"
+?? "../../../../../../Downloads/try 2.pdf"
+?? ../../../../../../Downloads/tsetup.6.1.3.dmg
+?? ../../../../../../Downloads/ultimate_ukrainian_conditionals.pptx
+?? ../../../../../../Downloads/umaid_diagram.png
+?? ../../../../../../Downloads/urm_diagram_palette.png
+?? ../../../../../../Downloads/urm_diagram_updated.png
+?? "../../../../../../Downloads/utweb_installer (1).exe"
+?? ../../../../../../Downloads/utweb_installer.exe
+?? ../../../../../../Downloads/vcredist_x86.exe
+?? ../../../../../../Downloads/zayava_vidpustka.docx
+?? ../../../../../../Downloads/zayava_vidpustka.pdf
+?? ../../../../../../Downloads/~$rmatted_program.docx
+?? "../../../../../../Downloads/~$\320\233\320\206\320\232_\320\220\320\240\320\225\320\242\320\234.docx"
+?? "../../../../../../Downloads/~$\320\261\320\260_2_\320\223\320\274\320\270\321\202\321\200\320\276\320\275\321\214.pdf"
+?? "../../../../../../Downloads/~$\320\271\320\276\321\203.docx"
+?? "../../../../../../Downloads/~$\321\202\320\260\321\202\320\272\320\260_\320\264\320\276_\320\273\320\260\320\261\320\270_3.docx"
+?? "../../../../../../Downloads/\320\206\320\223 \320\232\321\203\320\273\321\226\320\272 \320\273\320\260\320\2615.pdf"
+?? "../../../../../../Downloads/\320\206\320\223 \320\232\321\203\320\273\321\226\320\272 \320\273\320\260\320\2616.pdf"
+?? "../../../../../../Downloads/\320\206\320\223 \320\232\321\203\320\273\321\226\320\272 \320\273\320\260\320\2617.pdf"
+?? "../../../../../../Downloads/\320\206\320\223 \320\272\321\200 \320\232\321\203\320\273\321\226\320\272 (1).pdf"
+?? "../../../../../../Downloads/\320\206\320\223 \320\272\321\200 \320\232\321\203\320\273\321\226\320\272.pdf"
+?? "../../../../../../Downloads/\320\206\320\223 \320\272\321\200 \320\242\320\270\321\211\320\265\320\275\320\272\320\276.pdf"
+?? "../../../../../../Downloads/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260 \320\263\321\200\320\260\321\204\321\226\320\272\320\260. Lab2.docx"
+?? "../../../../../../Downloads/\320\206\320\275\320\266\320\265\320\275\320\265\321\200\320\275\320\260 \320\263\321\200\320\260\321\204\321\226\320\272\320\260.docx"
+?? "../../../../../../Downloads/\320\220\321\200\321\202\320\265\320\274 (1).docx"
+?? "../../../../../../Downloads/\320\220\321\200\321\202\320\265\320\274 \320\232\321\203\320\273\321\226\320\272 (1).pdf"
+?? "../../../../../../Downloads/\320\220\321\200\321\202\320\265\320\274 \320\232\321\203\320\273\321\226\320\272 (2).pdf"
+?? "../../../../../../Downloads/\320\220\321\200\321\202\320\265\320\274 \320\232\321\203\320\273\321\226\320\272 (3).pdf"
+?? "../../../../../../Downloads/\320\220\321\200\321\202\320\265\320\274 \320\232\321\203\320\273\321\226\320\272 (4).pdf"
+?? "../../../../../../Downloads/\320\220\321\200\321\202\320\265\320\274 \320\232\321\203\320\273\321\226\320\272.pdf"
+?? "../../../../../../Downloads/\320\220\321\200\321\202\320\265\320\274.docx"
+?? "../../../../../../Downloads/\320\221\321\226\320\273\320\265\321\206\321\214\320\272\320\270\320\271 \320\263\321\200\321\203\320\277\320\260 \320\242\320\270\321\211\320\265\320\275\320\272\320\276, \320\234\320\260\320\273\320\265\321\206\321\214\320\272\320\270\320\271, \320\232\321\203\320\273\321\226\320\272.docx"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\320\273\320\276\320\274_\320\232\320\276\320\261\320\265\321\200\320\275\321\226\320\272_\320\241_\320\241 (1).pdf"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\320\273\320\276\320\274_\320\232\320\276\320\261\320\265\321\200\320\275\321\226\320\272_\320\241_\320\241.doc"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\320\273\320\276\320\274_\320\232\320\276\320\261\320\265\321\200\320\275\321\226\320\272_\320\241_\320\241.pdf"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\320\273\320\276\320\274_\320\232\321\203\320\273\321\226\320\272_\320\220_\320\232.docx"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\320\273\320\276\320\274_\320\237\321\200\320\260\320\272\321\202\320\270\320\272\320\260_\320\232\321\203\320\273\321\226\320\272_\320\220_\320\232 (1).docx"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\320\273\320\276\320\274_\320\237\321\200\320\260\320\272\321\202\320\270\320\272\320\260_\320\232\321\203\320\273\321\226\320\272_\320\220_\320\232 (2).docx"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\320\273\320\276\320\274_\320\237\321\200\320\260\320\272\321\202\320\270\320\272\320\260_\320\232\321\203\320\273\321\226\320\272_\320\220_\320\232 (3).docx"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\320\273\320\276\320\274_\320\237\321\200\320\260\320\272\321\202\320\270\320\272\320\260_\320\232\321\203\320\273\321\226\320\272_\320\220_\320\232 (4).docx"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\320\273\320\276\320\274_\320\237\321\200\320\260\320\272\321\202\320\270\320\272\320\260_\320\232\321\203\320\273\321\226\320\272_\320\220_\320\232 (5).docx"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\320\273\320\276\320\274_\320\237\321\200\320\260\320\272\321\202\320\270\320\272\320\260_\320\232\321\203\320\273\321\226\320\272_\320\220_\320\232.docx"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\320\273\320\276\320\274_\320\237\321\200\320\260\320\272\321\202\320\270\320\272\320\260_\320\232\321\203\320\273\321\226\320\272_\320\220_\320\232.docx.pdf"
+?? "../../../../../../Downloads/\320\224\320\270\320\277\321\200\320\276\320\274 \320\277\321\200\320\265\320\267\320\265\320\275\321\202\320\260\321\206\321\226\321\217.pdf"
+?? "../../../../../../Downloads/\320\224\320\276\320\272\321\203\320\274\320\265\320\275\321\202 \320\261\320\265\320\267 \320\275\320\260\320\267\320\262\320\270.docx"
+?? "../../../../../../Downloads/\320\224\320\276\320\277\320\276\320\262\321\226\320\264\321\214.docx"
+?? "../../../../../../Downloads/\320\225\320\273\320\265\320\272\321\202\321\200\320\276\320\275\320\275\320\260 \321\202\320\260\320\261\320\273\320\270\321\206\321\217 \320\261\320\265\320\267 \320\275\320\260\320\267\320\262\320\270.xlsx"
+?? "../../../../../../Downloads/\320\227\320\262\320\265\321\200\320\275\320\265\320\275\320\275\321\217.pdf"
+?? "../../../../../../Downloads/\320\232\321\203\320\273\321\226\320\272_\320\220\321\200\321\202\320\265\320\274_ \320\206\320\223_\320\277\321\226\320\264\321\201\321\203\320\274\320\272\320\276\320\262\320\260.pdf"
+?? "../../../../../../Downloads/\320\232\321\203\320\273\321\226\320\272_\320\273\320\260\320\2612_\320\237\320\222\320\241 (1).pdf"
+?? "../../../../../../Downloads/\320\232\321\203\320\273\321\226\320\272_\320\273\320\260\320\2612_\320\237\320\222\320\241.docx"
+?? "../../../../../../Downloads/\320\232\321\203\320\273\321\226\320\272_\320\273\320\260\320\2612_\320\237\320\222\320\241.pdf"
+?? "../../../../../../Downloads/\320\232\321\203\320\273\321\226\320\272_\320\273\320\260\320\2613_\320\237\320\222\320\241.docx"
+?? "../../../../../../Downloads/\320\232\321\203\320\273\321\226\320\272_\320\273\320\260\320\2613_\320\237\320\222\320\241.pdf"
+?? "../../../../../../Downloads/\320\232\321\203\320\273\321\226\320\272_\320\273\320\260\320\2614_\320\237\320\222\320\241.docx"
+?? "../../../../../../Downloads/\320\232\321\203\320\273\321\226\320\272_\320\273\320\260\320\2614_\320\237\320\222\320\241.pdf"
+?? "../../../../../../Downloads/\320\234\320\260\321\201\320\270\320\262\320\270 \321\202\320\260 \320\232\320\273\320\260\321\201\321\202\320\265\321\200\320\270.pdf"
+?? "../../../../../../Downloads/\320\234\320\276\320\264\321\203\320\273\321\214\320\275\320\260 \321\200\320\276\320\261\320\276\321\202\320\260 \320\232\321\203\320\273\321\226\320\272\320\260 \320\220\321\200\321\202\320\265\320\274\320\260.pdf"
+?? "../../../../../../Downloads/\320\236\320\275\320\276\320\262\320\273\320\265\320\275\320\265_\320\242\320\227_\320\276\321\200\320\263\320\260\320\275\320\260\320\271\320\267\320\265\321\200.pdf"
+?? "../../../../../../Downloads/\320\236\320\277\320\270\321\201 \321\200\320\276\320\261\320\276\321\202\320\270.docx"
+?? "../../../../../../Downloads/\320\237\320\240\320\236_\320\221\320\276\321\200\320\265\321\206\321\214\320\272\320\260_\320\273\321\2003.pdf"
+?? "../../../../../../Downloads/\320\237\320\240\320\236_\320\221\320\276\321\200\320\265\321\206\321\214\320\272\320\260_\320\273\321\2006 (1).docx"
+?? "../../../../../../Downloads/\320\237\320\240\320\236_\320\221\320\276\321\200\320\265\321\206\321\214\320\272\320\260_\320\273\321\2006 (1).pdf"
+?? "../../../../../../Downloads/\320\237\320\240\320\236_\320\221\320\276\321\200\320\265\321\206\321\214\320\272\320\260_\320\273\321\2006.pdf"
+?? "../../../../../../Downloads/\320\237\320\240\320\236_\320\233\320\260\320\2614 (1).pdf"
+?? "../../../../../../Downloads/\320\237\320\240\320\236_\320\233\320\260\320\2614.pdf"
+?? "../../../../../../Downloads/\320\237\320\273\320\260\320\275_\321\200\320\276\320\267\321\200\320\276\320\261\320\272\320\270_\320\236\321\200\320\263\320\260\320\275\320\260\320\271\320\267\320\265\321\200.docx"
+?? "../../../../../../Downloads/\320\237\321\200\320\265\320\267\320\260 \321\210\320\260\320\261\320\273\320\276\320\275 (1).pdf"
+?? "../../../../../../Downloads/\320\237\321\200\320\265\320\267\320\260 \321\210\320\260\320\261\320\273\320\276\320\275.pdf"
+?? "../../../../../../Downloads/\320\237\321\200\320\265\320\267\320\265\320\275\321\202\320\260\321\206\321\226\321\217 \320\275\320\260 \320\267\320\260\321\205\320\270\321\201\321\202.pdf"
+?? "../../../../../../Downloads/\320\237\321\200\320\265\320\267\320\265\320\275\321\202\320\260\321\206\321\226\321\217_\320\224\320\270\320\277\320\273\320\276\320\274_\320\232\321\203\320\273\321\226\320\272_\320\220\321\200\321\202\320\265\320\274.pptx"
+?? "../../../../../../Downloads/\320\237\321\200\320\265\320\267\320\265\320\275\321\202\320\260\321\206\321\226\321\217_\320\232\321\203\320\273\321\226\320\272_6_\321\201\320\273\320\260\320\271\320\264\321\226\320\262_v2.pptx"
+?? "../../../../../../Downloads/\320\240\320\265\320\272\320\262\321\226\320\267\320\270\321\202\320\270 \320\272\320\260\321\200\321\202\320\272\320\270 monobank.pdf"
+?? "../../../../../../Downloads/\320\241\320\272\320\273\320\260\320\264\320\275\320\260_ActivityDiagram_3\321\201\321\206\320\265\320\275\320\260\321\200\321\226\321\227.png"
+?? "../../../../../../Downloads/\320\241\320\272\320\273\320\260\320\264\320\275\320\260_ActivityDiagram_3\321\201\321\206\320\265\320\275\320\260\321\200\321\226\321\227_HQ.png"
+?? "../../../../../../Downloads/\320\241\321\206\320\265\320\275\320\260\321\200\321\226\320\2711_\320\251\320\276\320\264\320\265\320\275\320\275\320\260\320\240\321\203\321\202\320\270\320\275\320\260_ActivityDiagram.png"
+?? "../../../../../../Downloads/\320\242\320\227.xlsx"
+?? "../../../../../../Downloads/\320\242\320\265\321\201\321\202 excel \320\261\320\265\320\267\320\267\320\260\321\201\321\202\320\260\320\262\320\275\321\226 \320\260\321\200\321\202.xlsx"
+?? "../../../../../../Downloads/\320\242\320\265\321\201\321\202 excel \320\261\320\265\320\267\320\267\320\260\321\201\321\202\320\260\320\262\320\275\321\226 \320\274\321\226\320\271.xlsx"
+?? "../../../../../../Downloads/\320\242\320\265\321\201\321\202 excel \320\261\320\265\320\267\320\267\320\260\321\201\321\202\320\260\320\262\320\275\321\226.xlsx"
+?? "../../../../../../Downloads/\320\242\320\265\321\201\321\202\320\276\320\262\320\265 \320\267\320\260\320\262\320\264\320\260\320\275\320\275\321\217 \320\275\320\260 \320\277\320\276\320\267\320\270\321\206\321\226\321\216 Junior PPC Specialist.xlsx"
+?? "../../../../../../Downloads/\320\243\320\272\321\200_\321\201\320\272\321\200\320\270\320\277\321\202.docx"
+?? "../../../../../../Downloads/\320\245\320\220\320\240\320\220\320\232\320\242\320\225\320\240\320\230\320\241\320\242\320\230\320\232\320\220 \320\231 \320\236\320\246\320\206\320\235\320\232\320\220 \320\240\320\236\320\221\320\236\320\242\320\230 \320\241\320\242\320\243\320\224\320\225\320\235\320\242\320\220 \320\235\320\220 \320\237\320\240\320\220\320\232\320\242\320\230\320\246\320\206 (1).docx"
+?? "../../../../../../Downloads/\320\245\320\220\320\240\320\220\320\232\320\242\320\225\320\240\320\230\320\241\320\242\320\230\320\232\320\220 \320\231 \320\236\320\246\320\206\320\235\320\232\320\220 \320\240\320\236\320\221\320\236\320\242\320\230 \320\241\320\242\320\243\320\224\320\225\320\235\320\242\320\220 \320\235\320\220 \320\237\320\240\320\220\320\232\320\242\320\230\320\246\320\206.docx"
+?? "../../../../../../Downloads/\320\246\320\236\320\241_\320\221\320\276\321\200\320\265\321\206\321\214\320\272\320\260_\320\273\321\2003.docx"
+?? "../../../../../../Downloads/\320\246\320\236\320\241_\320\221\320\276\321\200\320\265\321\206\321\214\320\272\320\260_\320\273\321\2003.pdf"
+?? "../../../../../../Downloads/\320\246\320\236\320\241_\320\221\320\276\321\200\320\265\321\206\321\214\320\272\320\260_\320\273\321\2004.docx"
+?? "../../../../../../Downloads/\320\246\320\236\320\241_\320\221\320\276\321\200\320\265\321\206\321\214\320\272\320\260_\320\273\321\2004.pdf"
+?? "../../../../../../Downloads/\320\267\320\261\321\226\321\200\320\275\320\270\320\271.sql"
+?? "../../../../../../Downloads/\320\271\320\276\321\203.docx"
+?? ../../../../../../Library/
+?? ../../../../../../Movies/
+?? ../../../../../../Music/
+?? ../../../../../../My_System.lnk
+?? ../../../../../../Oracle/
+?? ../../../../../../Parallels/
+?? ../../../../../../Pictures/
+?? ../../../../../../PostgreSQL/
+?? ../../../../../../Public/
+?? ../../../../../../PyCharmMiscProject/
+?? "../../../../../../The_way/Data visualization/"
+?? ../../../../../../The_way/Day_6.docx
+?? ../../../../../../The_way/Epam/
+?? ../../../../../../The_way/FileLog/
+?? "../../../../../../The_way/Weathering With You (2019) UHD BDRemux 2160p Dolby Vision, HDR.mkv"
+?? "../../../../../../The_way/Work 2/"
+?? ../../../../../../The_way/Work/
+?? ../../../../../../The_way/script_en.docx
+?? ../../../../../../The_way/~$ript_en.docx
+?? "../../../../../../The_way/~$\321\200\321\201\320\276\320\262\320\260_\320\237\320\242\320\246\320\220.docx"
+?? "../../../../../../The_way/\320\240\321\226\321\210\320\265\320\275\320\275\321\217.zip"
+?? "../../../../../../The_way/\320\241++/"
+?? "../../../../../../The_way/\320\243\320\272\321\200_\321\201\320\272\321\200\320\270\320\277\321\202.docx"
+?? ../../../../../../fp-lab3/
+?? ../../../../../../fp-lab4/
+?? ../../../../../../lab1.hs
+?? ../../../../../../lab2fp/
+?? ../../../../../../venv/
